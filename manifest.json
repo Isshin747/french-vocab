@@ -1,0 +1,16 @@
+{
+  "name": "French Vocabulary",
+  "short_name": "French Vocab",
+  "description": "My French vocabulary learning app",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#081c15",
+  "theme_color": "#1b4332",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

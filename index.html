@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#1b4332">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<link
+  rel="apple-touch-icon"
+  href="icon.png"
+>
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>French Vocabulary</title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+</head>
+
+<body>
+
+  <!-- =========================
+       レベル選択
+  ========================== -->
+
+  <header class="level-menu">
+
+    <h1>
+      🇫🇷 French Vocabulary
+    </h1>
+
+    <nav class="level-buttons">
+
+      <button
+        class="level-btn active"
+        data-level="A1"
+      >
+        A1
+      </button>
+
+      <button
+        class="level-btn"
+        data-level="A2"
+      >
+        A2
+      </button>
+
+      <button
+        class="level-btn"
+        data-level="B1"
+      >
+        B1
+      </button>
+
+      <button
+        class="level-btn"
+        data-level="B2"
+      >
+        B2
+      </button>
+
+      <button
+        class="level-btn"
+        data-level="C1"
+      >
+        C1
+      </button>
+
+    </nav>
+
+  </header>
+
+
+  <!-- =========================
+       メイン
+  ========================== -->
+
+  <main class="main-layout">
+
+
+    <!-- =========================
+         単語目次
+    ========================== -->
+
+    <aside class="word-menu">
+
+      <h2 id="menuTitle">
+        A1 Vocabulary
+      </h2>
+
+      <div
+        id="wordList"
+        class="word-list"
+      >
+      </div>
+
+    </aside>
+
+
+    <!-- =========================
+         単語カード
+    ========================== -->
+
+    <section class="study-area">
+
+      <div class="card">
+
+        <p id="levelText">
+          A1
+        </p>
+
+        <p id="progress">
+          1 / 5
+        </p>
+
+
+        <h2 id="word">
+          parler
+        </h2>
+
+
+        <p id="meaning">
+          話す
+        </p>
+
+
+        <div class="example-box">
+
+          <p id="sentence">
+            Je parle français.
+          </p>
+
+          <p id="sentenceMeaning">
+            私はフランス語を話します。
+          </p>
+
+        </div>
+
+
+        <div class="buttons">
+
+          <button id="previousBtn">
+            ◀ PREVIOUS
+          </button>
+
+          <button id="playBtn">
+            🔊 PLAY
+          </button>
+
+          <button id="stopBtn">
+            ⏹ STOP
+          </button>
+
+          <button id="nextBtn">
+            NEXT ▶
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <script src="script.js"></script>
+
+  <script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register(
+      "service-worker.js"
+    );
+  }
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,453 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+
+  min-height: 100vh;
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  background:
+    linear-gradient(
+      135deg,
+      #081c15,
+      #1b4332,
+      #2d6a4f
+    );
+
+  color: white;
+}
+
+
+/* =========================
+   上のレベルメニュー
+========================= */
+
+.level-menu {
+  padding: 25px;
+
+  text-align: center;
+
+  background:
+    rgba(
+      0,
+      0,
+      0,
+      0.3
+    );
+}
+
+.level-menu h1 {
+  margin-top: 0;
+
+  margin-bottom: 20px;
+}
+
+
+.level-buttons {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+}
+
+
+.level-btn {
+  width: 70px;
+
+  padding: 12px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: white;
+
+  color: #1b4332;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.25s;
+}
+
+
+.level-btn:hover {
+  transform:
+    translateY(-3px);
+
+  background:
+    #b7e4c7;
+}
+
+
+.level-btn.active {
+  background:
+    #52b788;
+
+  color: white;
+}
+
+
+/* =========================
+   メインレイアウト
+========================= */
+
+.main-layout {
+  width: 95%;
+
+  max-width: 1100px;
+
+  margin: 30px auto;
+
+  display: grid;
+
+  grid-template-columns:
+    260px 1fr;
+
+  gap: 30px;
+}
+
+
+/* =========================
+   左側の単語目次
+========================= */
+
+.word-menu {
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.1
+    );
+
+  border-radius: 18px;
+
+  padding: 20px;
+
+  max-height: 650px;
+
+  overflow-y: auto;
+}
+
+
+.word-menu h2 {
+  margin-top: 0;
+
+  text-align: center;
+
+  font-size: 20px;
+}
+
+
+.word-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+
+.word-item {
+  width: 100%;
+
+  padding: 12px 15px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.12
+    );
+
+  color: white;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+
+.word-item:hover {
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.25
+    );
+
+  transform:
+    translateX(5px);
+}
+
+
+.word-item.active {
+  background:
+    #52b788;
+
+  font-weight: bold;
+}
+
+
+/* =========================
+   学習画面
+========================= */
+
+.study-area {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: flex-start;
+}
+
+
+.card {
+  width: 100%;
+
+  max-width: 700px;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.1
+    );
+
+  border:
+    1px solid
+    rgba(
+      255,
+      255,
+      255,
+      0.2
+    );
+
+  border-radius: 20px;
+
+  padding: 45px;
+
+  text-align: center;
+
+  backdrop-filter:
+    blur(10px);
+
+  box-shadow:
+    0 15px 40px
+    rgba(
+      0,
+      0,
+      0,
+      0.3
+    );
+}
+
+
+#levelText {
+  display: inline-block;
+
+  padding:
+    6px 15px;
+
+  background:
+    #52b788;
+
+  border-radius:
+    30px;
+
+  font-weight:
+    bold;
+}
+
+
+#progress {
+  color:
+    #b7e4c7;
+}
+
+
+#word {
+  margin:
+    25px 0 10px;
+
+  font-size:
+    52px;
+
+  color:
+    #95d5b2;
+}
+
+
+#meaning {
+  font-size:
+    22px;
+
+  margin-bottom:
+    30px;
+}
+
+
+.example-box {
+  background:
+    rgba(
+      0,
+      0,
+      0,
+      0.25
+    );
+
+  border-radius:
+    14px;
+
+  padding:
+    25px;
+
+  margin-bottom:
+    30px;
+}
+
+
+#sentence {
+  font-size:
+    22px;
+
+  line-height:
+    1.6;
+}
+
+
+#sentenceMeaning {
+  color:
+    #d8f3dc;
+
+  margin-top:
+    10px;
+}
+
+
+/* =========================
+   ボタン
+========================= */
+
+.buttons {
+  display:
+    flex;
+
+  justify-content:
+    center;
+
+  gap:
+    10px;
+
+  flex-wrap:
+    wrap;
+}
+
+
+.buttons button {
+  border:
+    none;
+
+  border-radius:
+    10px;
+
+  padding:
+    12px 18px;
+
+  cursor:
+    pointer;
+
+  font-weight:
+    bold;
+
+  transition:
+    0.25s;
+}
+
+
+.buttons button:hover {
+  transform:
+    translateY(-3px)
+    scale(1.03);
+}
+
+
+#playBtn {
+  background:
+    #52b788;
+
+  color:
+    white;
+}
+
+
+#stopBtn {
+  background:
+    #e63946;
+
+  color:
+    white;
+}
+
+
+#previousBtn,
+#nextBtn {
+  background:
+    white;
+
+  color:
+    #1b4332;
+}
+
+
+/* =========================
+   スマホ
+========================= */
+
+@media (
+  max-width: 750px
+) {
+
+  .main-layout {
+    grid-template-columns:
+      1fr;
+  }
+
+
+  .word-menu {
+    max-height:
+      230px;
+  }
+
+
+  .card {
+    padding:
+      25px;
+  }
+
+
+  #word {
+    font-size:
+      38px;
+  }
+
+}

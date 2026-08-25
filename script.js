@@ -3446,50 +3446,1695 @@ const vocabulary = {
 
   B1: [
 
-    {
-      word: "améliorer",
-      meaning: "改善する",
-      sentence:
-        "Je veux améliorer mon français.",
-      sentenceMeaning:
-        "私はフランス語を上達させたいです。"
-    },
+    
 
-    {
-      word: "réussir",
-      meaning: "成功する・合格する",
-      sentence:
-        "Elle travaille beaucoup pour réussir son examen.",
-      sentenceMeaning:
-        "彼女は試験に合格するために一生懸命勉強しています。"
-    },
+  {
+    word: "Amérique",
+    meaning: "アメリカ大陸",
+    sentence: "Elle rêve de voyager en Amérique du Sud.",
+    sentenceMeaning: "彼女は南アメリカを旅行することを夢見ています。"
+  },
 
-    {
-      word: "découvrir",
-      meaning: "発見する",
-      sentence:
-        "J'aimerais découvrir de nouveaux pays.",
-      sentenceMeaning:
-        "私は新しい国々を知りたいです。"
-    },
+  {
+    word: "Eurovision",
+    meaning: "ユーロビジョン",
+    sentence: "Nous avons regardé l'Eurovision ensemble hier soir.",
+    sentenceMeaning: "私たちは昨夜一緒にユーロビジョンを見ました。"
+  },
 
-    {
-      word: "comprendre",
-      meaning: "理解する",
-      sentence:
-        "Je commence à comprendre cette question.",
-      sentenceMeaning:
-        "私はこの問題を理解し始めています。"
-    },
+  {
+    word: "Haïti",
+    meaning: "ハイチ",
+    sentence: "Haïti se trouve dans les Caraïbes.",
+    sentenceMeaning: "ハイチはカリブ海地域にあります。"
+  },
 
-    {
-      word: "profiter",
-      meaning: "活用する・楽しむ",
-      sentence:
-        "Il faut profiter de cette occasion.",
-      sentenceMeaning:
-        "この機会を活用するべきです。"
-    }
+  {
+    word: "dominicain",
+    meaning: "ドミニカ共和国の、ドミニカ人",
+    sentence: "J'ai rencontré un étudiant dominicain à l'université.",
+    sentenceMeaning: "私は大学でドミニカ共和国出身の学生に会いました。"
+  },
+
+  {
+    word: "sanction",
+    meaning: "制裁、処罰",
+    sentence: "L'entreprise risque une sanction si elle ne respecte pas la loi.",
+    sentenceMeaning: "その企業は法律を守らなければ処罰を受ける可能性があります。"
+  },
+
+  {
+    word: "civique",
+    meaning: "市民の、市民としての",
+    sentence: "L'éducation civique est enseignée à l'école.",
+    sentenceMeaning: "学校では市民教育が教えられています。"
+  },
+
+  {
+    word: "spécificité",
+    meaning: "特徴、特殊性",
+    sentence: "Chaque région possède ses propres spécificités culturelles.",
+    sentenceMeaning: "それぞれの地域には独自の文化的特徴があります。"
+  },
+
+  {
+    word: "Hexagone",
+    meaning: "フランス本土",
+    sentence: "Cette expression est surtout utilisée dans l'Hexagone.",
+    sentenceMeaning: "この表現は主にフランス本土で使われています。"
+  },
+
+  {
+    word: "rémunération",
+    meaning: "報酬、給与",
+    sentence: "La rémunération dépend de l'expérience professionnelle.",
+    sentenceMeaning: "給与は職務経験によって異なります。"
+  },
+
+  {
+    word: "prépa",
+    meaning: "グランゼコール準備級",
+    sentence: "Elle souhaite entrer en prépa après le lycée.",
+    sentenceMeaning: "彼女は高校卒業後にグランゼコール準備級へ進みたいと考えています。"
+  },
+
+  {
+    word: "interdiction",
+    meaning: "禁止",
+    sentence: "L'interdiction de fumer s'applique à tout le bâtiment.",
+    sentenceMeaning: "禁煙措置は建物全体に適用されます。"
+  },
+
+  {
+    word: "senior",
+    meaning: "高齢者、シニア",
+    sentence: "Cette association organise des activités pour les seniors.",
+    sentenceMeaning: "この団体は高齢者向けの活動を企画しています。"
+  },
+
+  {
+    word: "transporter",
+    meaning: "運ぶ、輸送する",
+    sentence: "Ce train peut transporter plus de cinq cents passagers.",
+    sentenceMeaning: "この列車は500人以上の乗客を運ぶことができます。"
+  },
+
+  {
+    word: "sensibiliser",
+    meaning: "意識を高める、啓発する",
+    sentence: "La campagne vise à sensibiliser les jeunes au changement climatique.",
+    sentenceMeaning: "このキャンペーンは若者の気候変動への意識を高めることを目的としています。"
+  },
+
+  {
+    word: "vague",
+    meaning: "波、波状の広がり",
+    sentence: "Une vague de chaleur touche actuellement le sud du pays.",
+    sentenceMeaning: "現在、その国の南部を熱波が襲っています。"
+  },
+
+  {
+    word: "représentatif",
+    meaning: "代表的な",
+    sentence: "Cet échantillon est représentatif de la population.",
+    sentenceMeaning: "このサンプルは人口全体を代表しています。"
+  },
+
+  {
+    word: "prospectif",
+    meaning: "将来を見通した、未来予測の",
+    sentence: "Cette étude prospective analyse les besoins des villes de demain.",
+    sentenceMeaning: "この未来予測研究は将来の都市のニーズを分析しています。"
+  },
+
+  {
+    word: "SMIC",
+    meaning: "フランスの法定最低賃金",
+    sentence: "Le montant du SMIC est régulièrement réévalué.",
+    sentenceMeaning: "法定最低賃金の金額は定期的に見直されます。"
+  },
+
+  {
+    word: "expérimenter",
+    meaning: "試す、実験する",
+    sentence: "La ville va expérimenter un nouveau système de transport.",
+    sentenceMeaning: "市は新しい交通システムを試験導入します。"
+  },
+
+  {
+    word: "prononcé",
+    meaning: "顕著な、はっきりした",
+    sentence: "On observe un contraste prononcé entre les deux régions.",
+    sentenceMeaning: "2つの地域の間には顕著な違いが見られます。"
+  },
+
+  {
+    word: "typologie",
+    meaning: "類型、分類",
+    sentence: "Les chercheurs ont établi une typologie des différents comportements.",
+    sentenceMeaning: "研究者たちはさまざまな行動の類型を作成しました。"
+  },
+
+  {
+    word: "sceau",
+    meaning: "印章、封印",
+    sentence: "Le document porte le sceau officiel de l'administration.",
+    sentenceMeaning: "その書類には行政機関の公式印が押されています。"
+  },
+
+  {
+    word: "e-mail",
+    meaning: "電子メール",
+    sentence: "Je vous enverrai la confirmation par e-mail.",
+    sentenceMeaning: "確認をメールでお送りします。"
+  },
+
+  {
+    word: "formulaire",
+    meaning: "申込書、フォーム",
+    sentence: "Veuillez remplir ce formulaire avant vendredi.",
+    sentenceMeaning: "金曜日までにこのフォームに記入してください。"
+  },
+
+  {
+    word: "menu",
+    meaning: "メニュー",
+    sentence: "Le menu du restaurant change chaque semaine.",
+    sentenceMeaning: "そのレストランのメニューは毎週変わります。"
+  },
+
+  {
+    word: "succursale",
+    meaning: "支店、支社",
+    sentence: "La banque ouvrira une nouvelle succursale en septembre.",
+    sentenceMeaning: "その銀行は9月に新しい支店を開設します。"
+  },
+
+  {
+    word: "macroéconomique",
+    meaning: "マクロ経済の",
+    sentence: "La situation macroéconomique reste relativement stable.",
+    sentenceMeaning: "マクロ経済の状況は比較的安定しています。"
+  },
+
+  {
+    word: "météorologique",
+    meaning: "気象の",
+    sentence: "Les services météorologiques annoncent de fortes pluies.",
+    sentenceMeaning: "気象当局は大雨を予報しています。"
+  },
+
+  {
+    word: "crédibilité",
+    meaning: "信頼性、信用",
+    sentence: "La crédibilité de cette source doit être vérifiée.",
+    sentenceMeaning: "この情報源の信頼性を確認する必要があります。"
+  },
+
+  {
+    word: "référente",
+    meaning: "女性担当者、女性の基準となる人",
+    sentence: "Vous pouvez contacter la référente du programme.",
+    sentenceMeaning: "そのプログラムの担当者に連絡できます。"
+  },
+
+  {
+    word: "mixité",
+    meaning: "混合、多様な構成",
+    sentence: "L'entreprise souhaite favoriser la mixité dans ses équipes.",
+    sentenceMeaning: "企業はチーム内の多様性を促進したいと考えています。"
+  },
+
+  {
+    word: "biomédical",
+    meaning: "生物医学の",
+    sentence: "Elle travaille dans le secteur de la recherche biomédicale.",
+    sentenceMeaning: "彼女は生物医学研究の分野で働いています。"
+  },
+
+  {
+    word: "bioinformatique",
+    meaning: "生命情報学、バイオインフォマティクス",
+    sentence: "La bioinformatique combine la biologie et l'informatique.",
+    sentenceMeaning: "バイオインフォマティクスは生物学と情報科学を組み合わせた分野です。"
+  },
+
+  {
+    word: "congrès",
+    meaning: "大会、学会、会議",
+    sentence: "Des chercheurs du monde entier participent à ce congrès.",
+    sentenceMeaning: "世界中の研究者がこの学会に参加しています。"
+  },
+
+  {
+    word: "borne",
+    meaning: "端末、境界標、充電設備",
+    sentence: "Vous pouvez acheter votre billet à cette borne.",
+    sentenceMeaning: "この端末で切符を購入できます。"
+  },
+
+  {
+    word: "cadastral",
+    meaning: "地籍の",
+    sentence: "Nous avons consulté le plan cadastral de la commune.",
+    sentenceMeaning: "私たちはその自治体の地籍図を確認しました。"
+  },
+
+  {
+    word: "tech",
+    meaning: "テクノロジー業界",
+    sentence: "Elle souhaite travailler dans le secteur de la tech.",
+    sentenceMeaning: "彼女はテクノロジー業界で働きたいと考えています。"
+  },
+
+  {
+    word: "remonter",
+    meaning: "さかのぼる、上る",
+    sentence: "L'histoire de ce bâtiment remonte au XVIIIe siècle.",
+    sentenceMeaning: "この建物の歴史は18世紀までさかのぼります。"
+  },
+
+  {
+    word: "photographique",
+    meaning: "写真の",
+    sentence: "Le musée organise une exposition photographique.",
+    sentenceMeaning: "その美術館では写真展が開催されています。"
+  },
+
+  {
+    word: "couvert",
+    meaning: "覆われた、屋根付きの",
+    sentence: "Le marché couvert est ouvert tous les matins.",
+    sentenceMeaning: "屋内市場は毎朝営業しています。"
+  },
+
+  {
+    word: "arbre",
+    meaning: "木",
+    sentence: "Ils ont planté plusieurs arbres dans le parc.",
+    sentenceMeaning: "彼らは公園に何本か木を植えました。"
+  },
+
+  {
+    word: "sélectionner",
+    meaning: "選択する",
+    sentence: "Vous devez sélectionner une réponse parmi les quatre propositions.",
+    sentenceMeaning: "4つの選択肢から1つ答えを選ばなければなりません。"
+  },
+
+  {
+    word: "atlas",
+    meaning: "地図帳",
+    sentence: "J'ai utilisé un atlas pour localiser cette région.",
+    sentenceMeaning: "私はその地域の位置を確認するために地図帳を使いました。"
+  },
+
+  {
+    word: "IA",
+    meaning: "人工知能",
+    sentence: "L'IA transforme progressivement le monde du travail.",
+    sentenceMeaning: "人工知能は徐々に労働の世界を変えています。"
+  },
+
+  {
+    word: "prototype",
+    meaning: "試作品、プロトタイプ",
+    sentence: "Les ingénieurs ont présenté le premier prototype.",
+    sentenceMeaning: "技術者たちは最初の試作品を発表しました。"
+  },
+
+  {
+    word: "repère",
+    meaning: "目印、基準点",
+    sentence: "La tour sert de repère aux voyageurs.",
+    sentenceMeaning: "その塔は旅行者の目印になっています。"
+  },
+
+  {
+    word: "préparation",
+    meaning: "準備",
+    sentence: "La préparation de l'examen demande plusieurs mois.",
+    sentenceMeaning: "試験の準備には数か月かかります。"
+  },
+
+  {
+    word: "décennie",
+    meaning: "10年間",
+    sentence: "La ville a beaucoup changé au cours de la dernière décennie.",
+    sentenceMeaning: "その都市はこの10年間で大きく変化しました。"
+  },
+
+  {
+    word: "pertinent",
+    meaning: "適切な、的確な",
+    sentence: "Votre remarque est particulièrement pertinente.",
+    sentenceMeaning: "あなたの指摘は特に的確です。"
+  },
+
+  {
+    word: "limité",
+    meaning: "限られた",
+    sentence: "Le nombre de places est limité.",
+    sentenceMeaning: "席数には限りがあります。"
+  },
+
+  {
+    word: "départemental",
+    meaning: "県の、県単位の",
+    sentence: "Le conseil départemental finance ce projet.",
+    sentenceMeaning: "県議会がこのプロジェクトに資金を提供しています。"
+  },
+
+  {
+    word: "familial",
+    meaning: "家族の",
+    sentence: "Ils dirigent une petite entreprise familiale.",
+    sentenceMeaning: "彼らは小さな家族経営の会社を運営しています。"
+  },
+
+  {
+    word: "adresser",
+    meaning: "送る、宛てる",
+    sentence: "Vous pouvez adresser votre demande au secrétariat.",
+    sentenceMeaning: "申請書を事務局に送ることができます。"
+  },
+
+  {
+    word: "proximité",
+    meaning: "近さ、近隣",
+    sentence: "J'apprécie la proximité de la gare.",
+    sentenceMeaning: "私は駅が近いことを気に入っています。"
+  },
+
+  {
+    word: "amplifier",
+    meaning: "増幅する、拡大する",
+    sentence: "Les réseaux sociaux peuvent amplifier une rumeur.",
+    sentenceMeaning: "SNSはうわさを拡散させることがあります。"
+  },
+
+  {
+    word: "déterminer",
+    meaning: "決定する、特定する",
+    sentence: "L'enquête cherche à déterminer la cause de l'accident.",
+    sentenceMeaning: "調査では事故の原因を特定しようとしています。"
+  },
+
+  {
+    word: "régulier",
+    meaning: "定期的な、規則的な",
+    sentence: "Un exercice régulier est bon pour la santé.",
+    sentenceMeaning: "定期的な運動は健康に良いです。"
+  },
+
+  {
+    word: "croiser",
+    meaning: "すれ違う、交差する",
+    sentence: "J'ai croisé mon professeur près de la gare.",
+    sentenceMeaning: "私は駅の近くで先生と偶然会いました。"
+  },
+
+  {
+    word: "piloter",
+    meaning: "操縦する、運営する",
+    sentence: "Elle pilote un projet international depuis deux ans.",
+    sentenceMeaning: "彼女は2年前から国際プロジェクトを運営しています。"
+  },
+
+  {
+    word: "calculer",
+    meaning: "計算する",
+    sentence: "Le logiciel calcule automatiquement le résultat.",
+    sentenceMeaning: "ソフトウェアが結果を自動的に計算します。"
+  },
+
+  {
+    word: "option",
+    meaning: "選択肢、オプション",
+    sentence: "Le train reste l'option la plus pratique.",
+    sentenceMeaning: "列車が依然として最も便利な選択肢です。"
+  },
+
+  {
+    word: "orientation",
+    meaning: "方向、進路",
+    sentence: "Les étudiants peuvent demander des conseils d'orientation.",
+    sentenceMeaning: "学生は進路相談を受けることができます。"
+  },
+
+  {
+    word: "modalité",
+    meaning: "方法、条件、方式",
+    sentence: "Les modalités d'inscription sont expliquées sur le site.",
+    sentenceMeaning: "登録方法はウェブサイトで説明されています。"
+  },
+
+  {
+    word: "conjoint",
+    meaning: "配偶者、共同の",
+    sentence: "Elle est venue en France avec son conjoint.",
+    sentenceMeaning: "彼女は配偶者と一緒にフランスへ来ました。"
+  },
+
+  {
+    word: "rubrique",
+    meaning: "欄、項目、コーナー",
+    sentence: "Vous trouverez l'information dans cette rubrique.",
+    sentenceMeaning: "この項目に情報が載っています。"
+  },
+
+  {
+    word: "offre",
+    meaning: "提供、求人、申し出",
+    sentence: "J'ai trouvé une offre d'emploi intéressante.",
+    sentenceMeaning: "興味深い求人を見つけました。"
+  },
+
+  {
+    word: "appuyer",
+    meaning: "押す、支持する",
+    sentence: "Appuyez sur ce bouton pour continuer.",
+    sentenceMeaning: "続けるにはこのボタンを押してください。"
+  },
+
+  {
+    word: "concret",
+    meaning: "具体的な",
+    sentence: "Nous avons besoin de solutions concrètes.",
+    sentenceMeaning: "私たちには具体的な解決策が必要です。"
+  },
+
+  {
+    word: "patrimonial",
+    meaning: "遺産の、財産の",
+    sentence: "Ce bâtiment présente un grand intérêt patrimonial.",
+    sentenceMeaning: "この建物には高い文化遺産的価値があります。"
+  },
+
+  {
+    word: "représentant",
+    meaning: "代表者",
+    sentence: "Un représentant de l'entreprise participera à la réunion.",
+    sentenceMeaning: "企業の代表者が会議に参加します。"
+  },
+
+  {
+    word: "métropole",
+    meaning: "大都市、都市圏",
+    sentence: "Lyon est une grande métropole française.",
+    sentenceMeaning: "リヨンはフランスの大都市です。"
+  },
+
+  {
+    word: "renouvelable",
+    meaning: "再生可能な",
+    sentence: "Le pays investit dans les énergies renouvelables.",
+    sentenceMeaning: "その国は再生可能エネルギーに投資しています。"
+  },
+
+  {
+    word: "observatoire",
+    meaning: "観測所、調査機関",
+    sentence: "L'observatoire publie régulièrement de nouvelles données.",
+    sentenceMeaning: "その調査機関は定期的に新しいデータを公開しています。"
+  },
+
+  {
+    word: "interface",
+    meaning: "インターフェース、接点",
+    sentence: "La nouvelle interface est plus facile à utiliser.",
+    sentenceMeaning: "新しいインターフェースはより使いやすくなっています。"
+  },
+
+  {
+    word: "retrait",
+    meaning: "撤回、引き出し、撤去",
+    sentence: "Le retrait d'argent est possible à ce distributeur.",
+    sentenceMeaning: "このATMで現金を引き出すことができます。"
+  },
+
+  {
+    word: "condamner",
+    meaning: "有罪判決を下す、非難する",
+    sentence: "Le tribunal l'a condamné à payer une amende.",
+    sentenceMeaning: "裁判所は彼に罰金を支払うよう判決を下しました。"
+  },
+
+  {
+    word: "actualiser",
+    meaning: "更新する",
+    sentence: "N'oubliez pas d'actualiser vos informations personnelles.",
+    sentenceMeaning: "個人情報を更新するのを忘れないでください。"
+  },
+
+  {
+    word: "restriction",
+    meaning: "制限",
+    sentence: "Certaines restrictions restent en vigueur.",
+    sentenceMeaning: "いくつかの制限は依然として有効です。"
+  },
+
+  {
+    word: "langage",
+    meaning: "言語、表現方法",
+    sentence: "Le langage utilisé dans ce rapport est très technique.",
+    sentenceMeaning: "この報告書で使われている言葉は非常に専門的です。"
+  },
+
+  {
+    word: "pédagogique",
+    meaning: "教育の、教育的な",
+    sentence: "Cette application propose plusieurs outils pédagogiques.",
+    sentenceMeaning: "このアプリはいくつかの教育用ツールを提供しています。"
+  },
+
+  {
+    word: "mathématique",
+    meaning: "数学の",
+    sentence: "Ce problème nécessite un raisonnement mathématique.",
+    sentenceMeaning: "この問題には数学的な思考が必要です。"
+  },
+
+  {
+    word: "éducatif",
+    meaning: "教育の、教育的な",
+    sentence: "Le gouvernement finance plusieurs projets éducatifs.",
+    sentenceMeaning: "政府はいくつかの教育プロジェクトに資金を提供しています。"
+  },
+
+  {
+    word: "confier",
+    meaning: "任せる、打ち明ける",
+    sentence: "Le directeur m'a confié une nouvelle mission.",
+    sentenceMeaning: "部長は私に新しい仕事を任せました。"
+  },
+
+  {
+    word: "séjour",
+    meaning: "滞在",
+    sentence: "Mon séjour en France a duré trois mois.",
+    sentenceMeaning: "私のフランス滞在は3か月間でした。"
+  },
+
+  {
+    word: "étendre",
+    meaning: "広げる、拡大する",
+    sentence: "L'entreprise souhaite étendre ses activités en Europe.",
+    sentenceMeaning: "その企業はヨーロッパで事業を拡大したいと考えています。"
+  },
+
+  {
+    word: "sociétal",
+    meaning: "社会全体に関する",
+    sentence: "L'intelligence artificielle soulève de nombreux enjeux sociétaux.",
+    sentenceMeaning: "人工知能は多くの社会的課題を提起しています。"
+  },
+
+  {
+    word: "maintien",
+    meaning: "維持",
+    sentence: "Le maintien de la biodiversité est essentiel.",
+    sentenceMeaning: "生物多様性の維持は不可欠です。"
+  },
+
+  {
+    word: "horizon",
+    meaning: "地平線、将来",
+    sentence: "De nouvelles possibilités apparaissent à l'horizon.",
+    sentenceMeaning: "新しい可能性が見え始めています。"
+  },
+
+  {
+    word: "simplifier",
+    meaning: "簡単にする、簡素化する",
+    sentence: "Ce service permet de simplifier les démarches administratives.",
+    sentenceMeaning: "このサービスによって行政手続きを簡素化できます。"
+  },
+
+  {
+    word: "expansion",
+    meaning: "拡大、発展",
+    sentence: "L'entreprise poursuit son expansion internationale.",
+    sentenceMeaning: "その企業は国際的な事業拡大を続けています。"
+  },
+
+  {
+    word: "temporaire",
+    meaning: "一時的な",
+    sentence: "Cette fermeture est seulement temporaire.",
+    sentenceMeaning: "この閉鎖は一時的なものにすぎません。"
+  },
+
+  {
+    word: "bloquer",
+    meaning: "ふさぐ、停止させる",
+    sentence: "Un accident a bloqué la circulation pendant une heure.",
+    sentenceMeaning: "事故によって交通が1時間止まりました。"
+  },
+
+  {
+    word: "décarbonation",
+    meaning: "脱炭素化",
+    sentence: "La décarbonation de l'industrie nécessite de lourds investissements.",
+    sentenceMeaning: "産業の脱炭素化には大規模な投資が必要です。"
+  },
+
+  {
+    word: "véhicule",
+    meaning: "車両",
+    sentence: "Ce parking dispose de bornes pour les véhicules électriques.",
+    sentenceMeaning: "この駐車場には電気自動車用の充電設備があります。"
+  },
+
+  {
+    word: "ferroviaire",
+    meaning: "鉄道の",
+    sentence: "Le réseau ferroviaire relie les principales villes.",
+    sentenceMeaning: "鉄道網が主要都市を結んでいます。"
+  },
+
+  {
+    word: "constitutionnel",
+    meaning: "憲法上の",
+    sentence: "Le Conseil constitutionnel examinera cette loi.",
+    sentenceMeaning: "憲法評議会がこの法律を審査します。"
+  },
+
+  {
+    word: "affiner",
+    meaning: "洗練する、さらに絞り込む",
+    sentence: "Nous devons affiner notre analyse avant de décider.",
+    sentenceMeaning: "決定する前に分析をさらに精密にする必要があります。"
+  },
+
+  {
+    word: "mortalité",
+    meaning: "死亡率",
+    sentence: "Le taux de mortalité a diminué dans cette région.",
+    sentenceMeaning: "この地域では死亡率が低下しました。"
+  },
+
+  {
+    word: "éolien",
+    meaning: "風力の",
+    sentence: "Le pays développe rapidement l'énergie éolienne.",
+    sentenceMeaning: "その国は風力エネルギーを急速に発展させています。"
+  },
+
+  {
+    word: "planète",
+    meaning: "惑星、地球",
+    sentence: "Nous devons mieux protéger notre planète.",
+    sentenceMeaning: "私たちは地球をもっと大切に守らなければなりません。"
+  },
+
+  {
+    word: "recyclage",
+    meaning: "リサイクル",
+    sentence: "Le recyclage permet de réduire la quantité de déchets.",
+    sentenceMeaning: "リサイクルによってごみの量を減らすことができます。"
+  },
+
+  {
+    word: "plastique",
+    meaning: "プラスチック",
+    sentence: "Nous essayons de réduire notre consommation de plastique.",
+    sentenceMeaning: "私たちはプラスチックの使用を減らそうとしています。"
+  },
+
+  {
+    word: "épreuve",
+    meaning: "試験、試練",
+    sentence: "L'épreuve écrite dure deux heures.",
+    sentenceMeaning: "筆記試験は2時間です。"
+  },
+
+  {
+    word: "sexiste",
+    meaning: "性差別的な",
+    sentence: "Cette remarque a été jugée sexiste.",
+    sentenceMeaning: "この発言は性差別的だと判断されました。"
+  },
+
+  {
+    word: "amiante",
+    meaning: "アスベスト、石綿",
+    sentence: "Le bâtiment doit être contrôlé pour détecter la présence d'amiante.",
+    sentenceMeaning: "建物にアスベストが含まれていないか検査する必要があります。"
+  },
+
+  {
+    word: "cérémonie",
+    meaning: "式典",
+    sentence: "La cérémonie commencera à dix heures.",
+    sentenceMeaning: "式典は10時に始まります。"
+  },
+
+  {
+    word: "démontrer",
+    meaning: "証明する、示す",
+    sentence: "Cette étude démontre l'efficacité de la méthode.",
+    sentenceMeaning: "この研究はその方法の有効性を示しています。"
+  },
+
+  {
+    word: "nécessité",
+    meaning: "必要性",
+    sentence: "Tout le monde reconnaît la nécessité d'agir rapidement.",
+    sentenceMeaning: "誰もが迅速に行動する必要性を認識しています。"
+  },
+
+  {
+    word: "cohérence",
+    meaning: "一貫性、整合性",
+    sentence: "Il faut vérifier la cohérence de votre argumentation.",
+    sentenceMeaning: "あなたの議論に一貫性があるか確認する必要があります。"
+  },
+
+  {
+    word: "terrorisme",
+    meaning: "テロリズム",
+    sentence: "La coopération internationale est essentielle pour lutter contre le terrorisme.",
+    sentenceMeaning: "テロ対策には国際協力が不可欠です。"
+  },
+
+  {
+    word: "intervenant",
+    meaning: "講演者、関係者",
+    sentence: "Chaque intervenant dispose de quinze minutes pour parler.",
+    sentenceMeaning: "各講演者には15分の発表時間があります。"
+  },
+
+  {
+    word: "électronique",
+    meaning: "電子の",
+    sentence: "Vous recevrez un billet électronique par e-mail.",
+    sentenceMeaning: "メールで電子チケットを受け取ります。"
+  },
+
+  {
+    word: "affichage",
+    meaning: "表示、掲示",
+    sentence: "L'affichage des résultats aura lieu demain.",
+    sentenceMeaning: "結果の掲示は明日行われます。"
+  },
+
+  {
+    word: "réserver",
+    meaning: "予約する",
+    sentence: "Je voudrais réserver une chambre pour deux nuits.",
+    sentenceMeaning: "2泊分の部屋を予約したいです。"
+  },
+
+  {
+    word: "hôte",
+    meaning: "主人、ホスト",
+    sentence: "Notre hôte nous a accueillis chaleureusement.",
+    sentenceMeaning: "ホストは私たちを温かく迎えてくれました。"
+  },
+
+  {
+    word: "métropolitain",
+    meaning: "大都市圏の",
+    sentence: "Le réseau métropolitain transporte des millions de voyageurs.",
+    sentenceMeaning: "大都市圏の交通網は何百万人もの乗客を運んでいます。"
+  },
+
+  {
+    word: "manquer",
+    meaning: "欠ける、逃す",
+    sentence: "Je ne veux pas manquer le dernier train.",
+    sentenceMeaning: "終電を逃したくありません。"
+  },
+
+  {
+    word: "soumettre",
+    meaning: "提出する",
+    sentence: "Vous devez soumettre votre candidature avant lundi.",
+    sentenceMeaning: "月曜日までに応募書類を提出しなければなりません。"
+  },
+
+  {
+    word: "cliquer",
+    meaning: "クリックする",
+    sentence: "Cliquez sur le lien pour ouvrir le document.",
+    sentenceMeaning: "文書を開くにはリンクをクリックしてください。"
+  },
+
+  {
+    word: "module",
+    meaning: "モジュール、学習単元",
+    sentence: "Ce cours comprend six modules différents.",
+    sentenceMeaning: "この授業には6つの異なる学習単元があります。"
+  },
+
+  {
+    word: "consultatif",
+    meaning: "諮問の",
+    sentence: "Le comité consultatif donnera son avis la semaine prochaine.",
+    sentenceMeaning: "諮問委員会は来週意見を示します。"
+  },
+
+  {
+    word: "inflation",
+    meaning: "インフレーション、物価上昇",
+    sentence: "L'inflation réduit le pouvoir d'achat des ménages.",
+    sentenceMeaning: "インフレは家庭の購買力を低下させます。"
+  },
+
+  {
+    word: "concentrer",
+    meaning: "集中させる、集中する",
+    sentence: "Je dois me concentrer sur mes études.",
+    sentenceMeaning: "私は勉強に集中しなければなりません。"
+  },
+
+  {
+    word: "dynamique",
+    meaning: "活発な、ダイナミックな",
+    sentence: "C'est une ville jeune et dynamique.",
+    sentenceMeaning: "そこは若々しく活気のある都市です。"
+  },
+
+  {
+    word: "profit",
+    meaning: "利益",
+    sentence: "L'entreprise a réalisé un profit important cette année.",
+    sentenceMeaning: "その企業は今年大きな利益を上げました。"
+  },
+
+  {
+    word: "économiste",
+    meaning: "経済学者",
+    sentence: "Cet économiste analyse l'évolution des prix.",
+    sentenceMeaning: "この経済学者は物価の推移を分析しています。"
+  },
+
+  {
+    word: "implanter",
+    meaning: "設置する、進出する",
+    sentence: "L'entreprise souhaite implanter une usine dans la région.",
+    sentenceMeaning: "その企業はこの地域に工場を設置したいと考えています。"
+  },
+
+  {
+    word: "progresser",
+    meaning: "進歩する、上達する",
+    sentence: "Il faut pratiquer régulièrement pour progresser en français.",
+    sentenceMeaning: "フランス語を上達させるには定期的に練習する必要があります。"
+  },
+
+  {
+    word: "clic",
+    meaning: "クリック",
+    sentence: "Vous pouvez accéder au service en un seul clic.",
+    sentenceMeaning: "ワンクリックでサービスにアクセスできます。"
+  },
+
+  {
+    word: "référent",
+    meaning: "担当者、基準となる人",
+    sentence: "Votre référent vous aidera pendant toute la formation.",
+    sentenceMeaning: "担当者が研修期間中ずっとあなたをサポートします。"
+  },
+
+  {
+    word: "multidisciplinaire",
+    meaning: "多分野にわたる",
+    sentence: "L'équipe multidisciplinaire réunit des médecins et des ingénieurs.",
+    sentenceMeaning: "その多分野チームには医師と技術者が参加しています。"
+  },
+
+  {
+    word: "valorisation",
+    meaning: "価値向上、活用",
+    sentence: "Le projet vise la valorisation du patrimoine local.",
+    sentenceMeaning: "このプロジェクトは地域遺産の価値向上を目指しています。"
+  },
+
+  {
+    word: "socle",
+    meaning: "土台、基盤",
+    sentence: "La confiance constitue le socle de cette coopération.",
+    sentenceMeaning: "信頼がこの協力関係の基盤となっています。"
+  },
+
+  {
+    word: "fédérateur",
+    meaning: "人々を結束させる",
+    sentence: "Le sport peut jouer un rôle fédérateur dans la société.",
+    sentenceMeaning: "スポーツは社会の人々を結びつける役割を果たすことがあります。"
+  },
+
+  {
+    word: "technicien",
+    meaning: "技術者",
+    sentence: "Un technicien viendra réparer la machine demain.",
+    sentenceMeaning: "明日、技術者が機械を修理しに来ます。"
+  },
+
+  {
+    word: "critère",
+    meaning: "基準、条件",
+    sentence: "Le prix n'est pas le seul critère de choix.",
+    sentenceMeaning: "価格だけが選択基準ではありません。"
+  },
+
+  {
+    word: "neuroscience",
+    meaning: "神経科学",
+    sentence: "Elle souhaite poursuivre ses recherches en neuroscience.",
+    sentenceMeaning: "彼女は神経科学の研究を続けたいと考えています。"
+  },
+
+  {
+    word: "Rhône",
+    meaning: "ローヌ川、ローヌ県",
+    sentence: "Le Rhône traverse plusieurs villes importantes.",
+    sentenceMeaning: "ローヌ川はいくつかの主要都市を流れています。"
+  },
+
+  {
+    word: "génie",
+    meaning: "工学、天才",
+    sentence: "Il étudie le génie civil à l'université.",
+    sentenceMeaning: "彼は大学で土木工学を学んでいます。"
+  },
+
+  {
+    word: "dater",
+    meaning: "日付を記す、〜にさかのぼる",
+    sentence: "Ce manuscrit date du XVIIe siècle.",
+    sentenceMeaning: "この写本は17世紀のものです。"
+  },
+
+  {
+    word: "synthèse",
+    meaning: "要約、総合",
+    sentence: "Pouvez-vous faire une synthèse de ce rapport ?",
+    sentenceMeaning: "この報告書を要約してもらえますか？"
+  },
+
+  {
+    word: "fermeture",
+    meaning: "閉鎖、閉店",
+    sentence: "La fermeture de la route durera deux jours.",
+    sentenceMeaning: "道路の閉鎖は2日間続きます。"
+  },
+
+  {
+    word: "initier",
+    meaning: "開始する、手ほどきする",
+    sentence: "La municipalité a initié plusieurs projets écologiques.",
+    sentenceMeaning: "自治体はいくつかの環境プロジェクトを開始しました。"
+  },
+
+  {
+    word: "artistique",
+    meaning: "芸術の",
+    sentence: "La ville possède une vie artistique très riche.",
+    sentenceMeaning: "その都市には非常に豊かな芸術活動があります。"
+  },
+
+  {
+    word: "solaire",
+    meaning: "太陽の、太陽光の",
+    sentence: "Des panneaux solaires ont été installés sur le toit.",
+    sentenceMeaning: "屋根に太陽光パネルが設置されました。"
+  },
+
+  {
+    word: "fondateur",
+    meaning: "創設者",
+    sentence: "Le fondateur de l'entreprise donnera une conférence.",
+    sentenceMeaning: "その企業の創設者が講演を行います。"
+  },
+
+  {
+    word: "Ukraine",
+    meaning: "ウクライナ",
+    sentence: "Elle a étudié l'histoire contemporaine de l'Ukraine.",
+    sentenceMeaning: "彼女はウクライナの現代史を学びました。"
+  },
+
+  {
+    word: "admissibilité",
+    meaning: "受験資格、適格性",
+    sentence: "Vous devez vérifier les conditions d'admissibilité.",
+    sentenceMeaning: "応募資格を確認する必要があります。"
+  },
+
+  {
+    word: "Wikimedia",
+    meaning: "ウィキメディア",
+    sentence: "Wikimedia soutient plusieurs projets de connaissance libre.",
+    sentenceMeaning: "ウィキメディアはいくつかの自由な知識のプロジェクトを支援しています。"
+  },
+
+  {
+    word: "canadien",
+    meaning: "カナダの、カナダ人",
+    sentence: "J'ai rencontré un chercheur canadien à Paris.",
+    sentenceMeaning: "私はパリでカナダ人研究者に会いました。"
+  },
+
+  {
+    word: "australien",
+    meaning: "オーストラリアの、オーストラリア人",
+    sentence: "Elle partage son appartement avec une étudiante australienne.",
+    sentenceMeaning: "彼女はオーストラリア人の女子学生とアパートを共有しています。"
+  },
+
+  {
+    word: "Malte",
+    meaning: "マルタ",
+    sentence: "Malte est une destination populaire en Méditerranée.",
+    sentenceMeaning: "マルタは地中海の人気の旅行先です。"
+  },
+
+  {
+    word: "Sénégal",
+    meaning: "セネガル",
+    sentence: "Le Sénégal se situe en Afrique de l'Ouest.",
+    sentenceMeaning: "セネガルは西アフリカに位置しています。"
+  },
+
+  {
+    word: "Colombie",
+    meaning: "コロンビア",
+    sentence: "Elle aimerait découvrir la Colombie un jour.",
+    sentenceMeaning: "彼女はいつかコロンビアを訪れてみたいと思っています。"
+  },
+
+  {
+    word: "vallée",
+    meaning: "谷",
+    sentence: "Le village se trouve au fond de la vallée.",
+    sentenceMeaning: "その村は谷の奥にあります。"
+  },
+
+  {
+    word: "suffrage",
+    meaning: "投票、選挙権",
+    sentence: "Le suffrage universel est un principe démocratique essentiel.",
+    sentenceMeaning: "普通選挙は民主主義の重要な原則です。"
+  },
+
+  {
+    word: "présidentielle",
+    meaning: "大統領選挙",
+    sentence: "La prochaine présidentielle suscite beaucoup d'intérêt.",
+    sentenceMeaning: "次の大統領選挙は大きな関心を集めています。"
+  },
+
+  {
+    word: "achever",
+    meaning: "完了する、終える",
+    sentence: "Nous devons achever ce travail avant vendredi.",
+    sentenceMeaning: "金曜日までにこの仕事を終えなければなりません。"
+  },
+
+  {
+    word: "revisiter",
+    meaning: "見直す、新たに解釈する",
+    sentence: "Le réalisateur revisite une histoire traditionnelle.",
+    sentenceMeaning: "その監督は伝統的な物語を新たな視点で描いています。"
+  },
+
+  {
+    word: "préservation",
+    meaning: "保護、保存",
+    sentence: "La préservation des forêts est une priorité.",
+    sentenceMeaning: "森林保護は優先事項です。"
+  },
+
+  {
+    word: "élaborer",
+    meaning: "作成する、練り上げる",
+    sentence: "Le gouvernement élabore une nouvelle stratégie énergétique.",
+    sentenceMeaning: "政府は新しいエネルギー戦略を策定しています。"
+  },
+
+  {
+    word: "diagnostic",
+    meaning: "診断、状況分析",
+    sentence: "Le médecin a établi un diagnostic précis.",
+    sentenceMeaning: "医師は正確な診断を下しました。"
+  },
+
+  {
+    word: "célibataire",
+    meaning: "独身の、独身者",
+    sentence: "Il vit seul et est célibataire.",
+    sentenceMeaning: "彼は一人暮らしで独身です。"
+  },
+
+  {
+    word: "égal",
+    meaning: "等しい、平等な",
+    sentence: "Tous les citoyens doivent avoir un accès égal à l'éducation.",
+    sentenceMeaning: "すべての市民が平等に教育を受けられるべきです。"
+  },
+
+  {
+    word: "définitivement",
+    meaning: "最終的に、完全に",
+    sentence: "Elle a définitivement quitté son ancien emploi.",
+    sentenceMeaning: "彼女は以前の仕事を完全に辞めました。"
+  },
+
+  {
+    word: "promulguer",
+    meaning: "公布する",
+    sentence: "Le président peut promulguer la loi après son adoption.",
+    sentenceMeaning: "大統領は法律の採択後にそれを公布できます。"
+  },
+
+  {
+    word: "immédiat",
+    meaning: "即時の、直接の",
+    sentence: "Cette mesure aura un effet immédiat.",
+    sentenceMeaning: "この措置は直ちに効果をもたらします。"
+  },
+
+  {
+    word: "tranquillité",
+    meaning: "静けさ、平穏",
+    sentence: "J'apprécie la tranquillité de ce quartier.",
+    sentenceMeaning: "私はこの地区の静けさが気に入っています。"
+  },
+
+  {
+    word: "concitoyen",
+    meaning: "同胞、同じ国・地域の住民",
+    sentence: "Il a appelé ses concitoyens à participer au vote.",
+    sentenceMeaning: "彼は市民に投票への参加を呼びかけました。"
+  },
+
+  {
+    word: "répression",
+    meaning: "取り締まり、弾圧",
+    sentence: "Les autorités ont renforcé la répression de la fraude.",
+    sentenceMeaning: "当局は詐欺への取り締まりを強化しました。"
+  },
+
+  {
+    word: "détourner",
+    meaning: "そらす、不正流用する",
+    sentence: "Il est accusé d'avoir détourné des fonds publics.",
+    sentenceMeaning: "彼は公金を不正流用した疑いをかけられています。"
+  },
+
+  {
+    word: "protoxyde",
+    meaning: "亜酸化物",
+    sentence: "Le protoxyde d'azote est aussi un gaz à effet de serre.",
+    sentenceMeaning: "亜酸化窒素も温室効果ガスの一つです。"
+  },
+
+  {
+    word: "azote",
+    meaning: "窒素",
+    sentence: "L'azote représente une grande partie de l'atmosphère.",
+    sentenceMeaning: "窒素は大気の大部分を占めています。"
+  },
+
+  {
+    word: "mortier",
+    meaning: "モルタル、迫撃砲",
+    sentence: "Les ouvriers utilisent du mortier pour réparer le mur.",
+    sentenceMeaning: "作業員たちは壁の修理にモルタルを使っています。"
+  },
+
+  {
+    word: "rave",
+    meaning: "レイブ、野外ダンスイベント",
+    sentence: "Une rave non autorisée a attiré plusieurs centaines de personnes.",
+    sentenceMeaning: "無許可のレイブに数百人が集まりました。"
+  },
+
+  {
+    word: "rodéo",
+    meaning: "ロデオ、危険走行",
+    sentence: "La police lutte contre les rodéos urbains.",
+    sentenceMeaning: "警察は市街地での危険走行を取り締まっています。"
+  },
+
+  {
+    word: "vidéoprotection",
+    meaning: "防犯カメラによる監視",
+    sentence: "La ville développe son système de vidéoprotection.",
+    sentenceMeaning: "市は防犯カメラシステムを拡充しています。"
+  },
+
+  {
+    word: "fouille",
+    meaning: "捜索、発掘",
+    sentence: "Les fouilles archéologiques ont révélé des objets anciens.",
+    sentenceMeaning: "考古学的発掘によって古い遺物が発見されました。"
+  },
+
+  {
+    word: "dérogation",
+    meaning: "特例、適用除外",
+    sentence: "Une dérogation peut être accordée dans certains cas.",
+    sentenceMeaning: "場合によっては特例が認められることがあります。"
+  },
+
+  {
+    word: "acétamipride",
+    meaning: "アセタミプリド",
+    sentence: "L'utilisation de l'acétamipride fait l'objet d'un débat environnemental.",
+    sentenceMeaning: "アセタミプリドの使用は環境面で議論の対象となっています。"
+  },
+
+  {
+    word: "stockage",
+    meaning: "保管、保存、ストレージ",
+    sentence: "Nous manquons d'espace de stockage sur cet ordinateur.",
+    sentenceMeaning: "このパソコンは保存容量が不足しています。"
+  },
+
+  {
+    word: "déloyal",
+    meaning: "不公正な、不誠実な",
+    sentence: "Cette pratique est considérée comme une concurrence déloyale.",
+    sentenceMeaning: "この行為は不公正な競争と見なされています。"
+  },
+
+  {
+    word: "loup",
+    meaning: "オオカミ",
+    sentence: "Des loups ont été observés dans cette région.",
+    sentenceMeaning: "この地域でオオカミが確認されました。"
+  },
+
+  {
+    word: "foncier",
+    meaning: "土地の、不動産用地の",
+    sentence: "Le prix du foncier augmente dans les grandes villes.",
+    sentenceMeaning: "大都市では土地価格が上昇しています。"
+  },
+
+  {
+    word: "foncière",
+    meaning: "不動産会社、土地に関する",
+    sentence: "La société foncière possède plusieurs immeubles.",
+    sentenceMeaning: "その不動産会社はいくつかの建物を所有しています。"
+  },
+
+  {
+    word: "distinct",
+    meaning: "異なる、明確に区別された",
+    sentence: "Les deux concepts sont clairement distincts.",
+    sentenceMeaning: "その2つの概念は明確に異なります。"
+  },
+
+  {
+    word: "loyer",
+    meaning: "家賃",
+    sentence: "Le loyer est assez élevé dans le centre-ville.",
+    sentenceMeaning: "中心街では家賃がかなり高いです。"
+  },
+
+  {
+    word: "facturer",
+    meaning: "請求する",
+    sentence: "L'hôtel nous a facturé vingt euros supplémentaires.",
+    sentenceMeaning: "ホテルは私たちに追加で20ユーロ請求しました。"
+  },
+
+  {
+    word: "locataire",
+    meaning: "借主、入居者",
+    sentence: "Le locataire doit prévenir le propriétaire avant son départ.",
+    sentenceMeaning: "借主は退去前に大家へ知らせなければなりません。"
+  },
+
+  {
+    word: "observation",
+    meaning: "観察、所見",
+    sentence: "Cette conclusion repose sur plusieurs années d'observation.",
+    sentenceMeaning: "この結論は数年間の観察に基づいています。"
+  },
+
+  {
+    word: "principal",
+    meaning: "主要な、主な",
+    sentence: "Le coût reste le principal obstacle au projet.",
+    sentenceMeaning: "費用が依然としてプロジェクトの最大の障害です。"
+  },
+
+  {
+    word: "quasiment",
+    meaning: "ほとんど",
+    sentence: "Le travail est quasiment terminé.",
+    sentenceMeaning: "仕事はほぼ終わっています。"
+  },
+
+  {
+    word: "intensité",
+    meaning: "強度、激しさ",
+    sentence: "L'intensité de la pluie a augmenté.",
+    sentenceMeaning: "雨の強さが増しました。"
+  },
+
+  {
+    word: "précoce",
+    meaning: "早期の、早熟な",
+    sentence: "Un diagnostic précoce peut améliorer les chances de traitement.",
+    sentenceMeaning: "早期診断によって治療の可能性を高められます。"
+  },
+
+  {
+    word: "étendu",
+    meaning: "広範囲の、広い",
+    sentence: "Le pays possède un réseau ferroviaire très étendu.",
+    sentenceMeaning: "その国には非常に広範な鉄道網があります。"
+  },
+
+  {
+    word: "rationalisation",
+    meaning: "合理化",
+    sentence: "La rationalisation des procédures permet de gagner du temps.",
+    sentenceMeaning: "手続きの合理化によって時間を節約できます。"
+  },
+
+  {
+    word: "indemnitaire",
+    meaning: "手当に関する、補償の",
+    sentence: "Le régime indemnitaire sera révisé cette année.",
+    sentenceMeaning: "手当制度は今年見直されます。"
+  },
+
+  {
+    word: "indemnité",
+    meaning: "手当、補償金",
+    sentence: "Les employés recevront une indemnité de déplacement.",
+    sentenceMeaning: "従業員は交通費手当を受け取ります。"
+  },
+
+  {
+    word: "surcoût",
+    meaning: "追加費用",
+    sentence: "Ce changement entraînera un surcoût important.",
+    sentenceMeaning: "この変更によって大きな追加費用が発生します。"
+  },
+
+  {
+    word: "portable",
+    meaning: "携帯できる、携帯電話",
+    sentence: "J'ai oublié mon portable à la maison.",
+    sentenceMeaning: "私は携帯電話を家に忘れました。"
+  },
+
+  {
+    word: "pollution",
+    meaning: "汚染、公害",
+    sentence: "La pollution de l'air reste un problème majeur.",
+    sentenceMeaning: "大気汚染は依然として重大な問題です。"
+  },
+
+  {
+    word: "notion",
+    meaning: "概念、基礎知識",
+    sentence: "Cette notion est essentielle pour comprendre le chapitre.",
+    sentenceMeaning: "この概念はその章を理解するうえで不可欠です。"
+  },
+
+  {
+    word: "fiche",
+    meaning: "用紙、シート、カード",
+    sentence: "J'ai préparé une fiche de vocabulaire pour réviser.",
+    sentenceMeaning: "復習するために単語シートを作りました。"
+  },
+
+  {
+    word: "assise",
+    meaning: "基盤、土台",
+    sentence: "Cette réforme doit reposer sur des assises solides.",
+    sentenceMeaning: "この改革は確かな基盤の上に成り立つ必要があります。"
+  },
+
+  {
+    word: "SNBC",
+    meaning: "国家低炭素戦略",
+    sentence: "La SNBC fixe les grandes orientations climatiques de la France.",
+    sentenceMeaning: "国家低炭素戦略はフランスの気候政策の大きな方向性を定めています。"
+  },
+
+  {
+    word: "mésinformation",
+    meaning: "誤情報",
+    sentence: "La mésinformation peut circuler très rapidement en ligne.",
+    sentenceMeaning: "誤情報はインターネット上で非常に速く広がることがあります。"
+  },
+
+  {
+    word: "démêler",
+    meaning: "解きほぐす、整理する",
+    sentence: "Il est difficile de démêler le vrai du faux.",
+    sentenceMeaning: "何が本当で何が嘘なのかを見分けるのは難しいです。"
+  },
+
+  {
+    word: "professionnalisation",
+    meaning: "職業化、職業能力の向上",
+    sentence: "Le stage contribue à la professionnalisation des étudiants.",
+    sentenceMeaning: "インターンシップは学生の職業能力向上に役立ちます。"
+  },
+
+  {
+    word: "licenciement",
+    meaning: "解雇",
+    sentence: "L'entreprise veut éviter les licenciements.",
+    sentenceMeaning: "その企業は解雇を避けたいと考えています。"
+  },
+
+  {
+    word: "rupture",
+    meaning: "断絶、破局、契約終了",
+    sentence: "La rupture du contrat doit être annoncée à l'avance.",
+    sentenceMeaning: "契約終了は事前に通知する必要があります。"
+  },
+
+  {
+    word: "salaire",
+    meaning: "給料",
+    sentence: "Son salaire a augmenté après sa promotion.",
+    sentenceMeaning: "彼の給料は昇進後に上がりました。"
+  },
+
+  {
+    word: "saisonnier",
+    meaning: "季節の、季節労働者",
+    sentence: "La région emploie de nombreux travailleurs saisonniers en été.",
+    sentenceMeaning: "この地域では夏に多くの季節労働者を雇っています。"
+  },
+
+  {
+    word: "lande",
+    meaning: "荒野、ヒースの原野",
+    sentence: "Nous avons marché pendant des heures à travers la lande.",
+    sentenceMeaning: "私たちは何時間も荒野を歩きました。"
+  },
+
+  {
+    word: "salarié",
+    meaning: "会社員、給与所得者",
+    sentence: "Chaque salarié bénéficie de plusieurs jours de congé.",
+    sentenceMeaning: "各従業員には何日かの休暇があります。"
+  },
+
+  {
+    word: "passeport",
+    meaning: "パスポート",
+    sentence: "N'oubliez pas de vérifier la date de validité de votre passeport.",
+    sentenceMeaning: "パスポートの有効期限を確認するのを忘れないでください。"
+  },
+
+  {
+    word: "contentieux",
+    meaning: "訴訟、紛争",
+    sentence: "Les deux entreprises cherchent à régler leur contentieux.",
+    sentenceMeaning: "2社は争いを解決しようとしています。"
+  },
+
+  {
+    word: "correctionnel",
+    meaning: "軽罪裁判の、刑事裁判の",
+    sentence: "L'affaire sera examinée par le tribunal correctionnel.",
+    sentenceMeaning: "その事件は軽罪裁判所で審理されます。"
+  },
+
+  {
+    word: "légitime",
+    meaning: "正当な",
+    sentence: "Cette inquiétude est parfaitement légitime.",
+    sentenceMeaning: "この不安は十分にもっともです。"
+  },
+
+  {
+    word: "paragraphe",
+    meaning: "段落",
+    sentence: "Essayez de résumer chaque paragraphe en une phrase.",
+    sentenceMeaning: "各段落を1文で要約してみてください。"
+  },
+
+  {
+    word: "suppression",
+    meaning: "削除、廃止",
+    sentence: "La suppression de ce service inquiète les habitants.",
+    sentenceMeaning: "このサービスの廃止を住民は心配しています。"
+  },
+
+  {
+    word: "désactiver",
+    meaning: "無効にする",
+    sentence: "Vous pouvez désactiver les notifications dans les paramètres.",
+    sentenceMeaning: "設定画面で通知を無効にできます。"
+  },
+
+  {
+    word: "audience",
+    meaning: "聴衆、視聴者数、審理",
+    sentence: "Cette émission attire une large audience.",
+    sentenceMeaning: "この番組は多くの視聴者を集めています。"
+  },
+
+  {
+    word: "voyageur",
+    meaning: "旅行者、乗客",
+    sentence: "Les voyageurs doivent conserver leur billet.",
+    sentenceMeaning: "乗客は切符を保管しておかなければなりません。"
+  },
+
+  {
+    word: "extraordinaire",
+    meaning: "並外れた、素晴らしい",
+    sentence: "Nous avons vécu une expérience extraordinaire.",
+    sentenceMeaning: "私たちは素晴らしい経験をしました。"
+  },
+
+  {
+    word: "requérir",
+    meaning: "必要とする、要求する",
+    sentence: "Ce poste requiert une bonne maîtrise de l'anglais.",
+    sentenceMeaning: "この職には高い英語力が必要です。"
+  },
+
+  {
+    word: "billet",
+    meaning: "切符、紙幣",
+    sentence: "J'ai acheté mon billet de train en ligne.",
+    sentenceMeaning: "私はオンラインで列車の切符を買いました。"
+  },
+
+  {
+    word: "gouverneur",
+    meaning: "知事、総裁",
+    sentence: "Le gouverneur a présenté les nouvelles mesures.",
+    sentenceMeaning: "知事は新しい措置を発表しました。"
+  },
+
+  {
+    word: "régulation",
+    meaning: "規制、調整",
+    sentence: "La régulation du marché vise à protéger les consommateurs.",
+    sentenceMeaning: "市場規制は消費者を保護することを目的としています。"
+  },
+
+  {
+    word: "filière",
+    meaning: "業界、専攻、流通経路",
+    sentence: "Il souhaite travailler dans la filière numérique.",
+    sentenceMeaning: "彼はデジタル産業で働きたいと考えています。"
+  },
+
+  {
+    word: "facteur",
+    meaning: "要因、郵便配達員",
+    sentence: "Le coût est un facteur important dans notre décision.",
+    sentenceMeaning: "費用は私たちの決定における重要な要因です。"
+  },
+
+  {
+    word: "intermédiation",
+    meaning: "仲介",
+    sentence: "Cette plateforme joue un rôle d'intermédiation entre les entreprises.",
+    sentenceMeaning: "このプラットフォームは企業間の仲介役を果たしています。"
+  },
+
+  {
+    word: "cryptographie",
+    meaning: "暗号技術、暗号学",
+    sentence: "La cryptographie permet de protéger les données numériques.",
+    sentenceMeaning: "暗号技術によってデジタルデータを保護できます。"
+  },
+
+  {
+    word: "cyber",
+    meaning: "サイバーの",
+    sentence: "Les entreprises doivent mieux se protéger contre les cyberattaques.",
+    sentenceMeaning: "企業はサイバー攻撃からより適切に身を守る必要があります。"
+  },
+
+  {
+    word: "monnaie",
+    meaning: "通貨、硬貨",
+    sentence: "L'euro est la monnaie utilisée dans plusieurs pays européens.",
+    sentenceMeaning: "ユーロは複数のヨーロッパ諸国で使われている通貨です。"
+  },
+
+  {
+    word: "Eurosystème",
+    meaning: "ユーロシステム",
+    sentence: "L'Eurosystème joue un rôle central dans la politique monétaire.",
+    sentenceMeaning: "ユーロシステムは金融政策で中心的な役割を担っています。"
+  },
+
+  {
+    word: "élection",
+    meaning: "選挙",
+    sentence: "L'élection aura lieu au mois de juin.",
+    sentenceMeaning: "選挙は6月に行われます。"
+  },
+
+  {
+    word: "caractériser",
+    meaning: "特徴づける",
+    sentence: "Une forte diversité caractérise cette région.",
+    sentenceMeaning: "高い多様性がこの地域の特徴です。"
+  },
+
+  {
+    word: "interdisciplinarité",
+    meaning: "学際性",
+    sentence: "L'interdisciplinarité favorise de nouvelles approches de recherche.",
+    sentenceMeaning: "学際性は新しい研究アプローチを促進します。"
+  },
+
+  {
+    word: "patient",
+    meaning: "患者、忍耐強い",
+    sentence: "Le médecin prend le temps d'écouter chaque patient.",
+    sentenceMeaning: "医師は一人ひとりの患者の話を丁寧に聞きます。"
+  },
+
+  {
+    word: "brevet",
+    meaning: "特許、資格証書",
+    sentence: "L'entreprise a déposé un brevet pour cette invention.",
+    sentenceMeaning: "その企業はこの発明について特許を出願しました。"
+  },
+
+  {
+    word: "subvention",
+    meaning: "補助金、助成金",
+    sentence: "L'association a reçu une subvention de la ville.",
+    sentenceMeaning: "その団体は市から助成金を受け取りました。"
+  }
+
 
   ],
 
@@ -3500,50 +5145,1793 @@ const vocabulary = {
 
   B2: [
 
-    {
-      word: "souligner",
-      meaning: "強調する",
-      sentence:
-        "Il faut souligner l'importance de l'éducation.",
-      sentenceMeaning:
-        "教育の重要性を強調する必要があります。"
-    },
+  
 
-    {
-      word: "encourager",
-      meaning: "促す・励ます",
-      sentence:
-        "Le gouvernement encourage les jeunes à étudier à l'étranger.",
-      sentenceMeaning:
-        "政府は若者に海外留学を促しています。"
-    },
+  {
+    word: "translationnel",
+    meaning: "橋渡し研究の、応用につなげる",
+    sentence: "Cette équipe développe un programme de recherche translationnelle.",
+    sentenceMeaning: "このチームは基礎研究を応用につなげる研究プログラムを進めています。"
+  },
 
-    {
-      word: "entraîner",
-      meaning: "引き起こす",
-      sentence:
-        "Cette décision pourrait entraîner des problèmes.",
-      sentenceMeaning:
-        "この決定は問題を引き起こす可能性があります。"
-    },
+  {
+    word: "structural",
+    meaning: "構造上の、構造的な",
+    sentence: "Le bâtiment présente plusieurs problèmes structurels.",
+    sentenceMeaning: "その建物にはいくつかの構造上の問題があります。"
+  },
 
-    {
-      word: "contribuer",
-      meaning: "貢献する",
-      sentence:
-        "Cette politique contribue à réduire la pollution.",
-      sentenceMeaning:
-        "この政策は汚染の削減に貢献しています。"
-    },
+  {
+    word: "génomique",
+    meaning: "ゲノムの、ゲノム科学",
+    sentence: "La recherche génomique progresse rapidement.",
+    sentenceMeaning: "ゲノム研究は急速に進歩しています。"
+  },
 
-    {
-      word: "remettre en question",
-      meaning: "疑問視する",
-      sentence:
-        "Cette étude remet en question cette théorie.",
-      sentenceMeaning:
-        "この研究はその理論に疑問を投げかけています。"
-    }
+  {
+    word: "thérapeutique",
+    meaning: "治療の、治療法",
+    sentence: "Cette découverte pourrait avoir des applications thérapeutiques.",
+    sentenceMeaning: "この発見は治療への応用につながる可能性があります。"
+  },
+
+  {
+    word: "été",
+    meaning: "夏",
+    sentence: "Nous passerons deux semaines en France cet été.",
+    sentenceMeaning: "私たちは今年の夏、フランスで2週間過ごします。"
+  },
+
+  {
+    word: "passionné",
+    meaning: "情熱を持った、熱中している",
+    sentence: "Il est passionné par l'histoire européenne.",
+    sentenceMeaning: "彼はヨーロッパ史に夢中です。"
+  },
+
+  {
+    word: "précieux",
+    meaning: "貴重な、大切な",
+    sentence: "Votre conseil m'a été très précieux.",
+    sentenceMeaning: "あなたの助言は私にとってとても貴重でした。"
+  },
+
+  {
+    word: "outiller",
+    meaning: "道具・手段を与える",
+    sentence: "Cette formation vise à mieux outiller les enseignants.",
+    sentenceMeaning: "この研修は教師により良い手段を提供することを目的としています。"
+  },
+
+  {
+    word: "startup",
+    meaning: "スタートアップ企業",
+    sentence: "Cette startup développe des applications éducatives.",
+    sentenceMeaning: "このスタートアップ企業は教育アプリを開発しています。"
+  },
+
+  {
+    word: "comparaison",
+    meaning: "比較",
+    sentence: "La comparaison entre les deux systèmes est intéressante.",
+    sentenceMeaning: "2つの制度の比較は興味深いです。"
+  },
+
+  {
+    word: "puits",
+    meaning: "井戸",
+    sentence: "Le village utilise encore l'eau d'un ancien puits.",
+    sentenceMeaning: "その村では今でも古い井戸の水を使っています。"
+  },
+
+  {
+    word: "architecture",
+    meaning: "建築、構造",
+    sentence: "J'aime beaucoup l'architecture traditionnelle de cette ville.",
+    sentenceMeaning: "私はこの都市の伝統建築がとても好きです。"
+  },
+
+  {
+    word: "harmoniser",
+    meaning: "調和させる、統一する",
+    sentence: "Les pays souhaitent harmoniser leurs règles.",
+    sentenceMeaning: "各国は規則を統一したいと考えています。"
+  },
+
+  {
+    word: "géographe",
+    meaning: "地理学者",
+    sentence: "Le géographe étudie l'évolution des villes.",
+    sentenceMeaning: "その地理学者は都市の変化を研究しています。"
+  },
+
+  {
+    word: "géolocalisé",
+    meaning: "位置情報付きの",
+    sentence: "L'application utilise des données géolocalisées.",
+    sentenceMeaning: "そのアプリは位置情報付きデータを利用しています。"
+  },
+
+  {
+    word: "inondation",
+    meaning: "洪水",
+    sentence: "Les fortes pluies ont provoqué plusieurs inondations.",
+    sentenceMeaning: "大雨によって複数の洪水が発生しました。"
+  },
+
+  {
+    word: "relief",
+    meaning: "地形、起伏",
+    sentence: "Le relief de cette région est très montagneux.",
+    sentenceMeaning: "この地域の地形は非常に山がちです。"
+  },
+
+  {
+    word: "enregistrement",
+    meaning: "登録、録音、記録",
+    sentence: "L'enregistrement de votre voix commence maintenant.",
+    sentenceMeaning: "あなたの音声の録音が今始まります。"
+  },
+
+  {
+    word: "géomatique",
+    meaning: "地理情報科学、ジオマティクス",
+    sentence: "La géomatique permet d'analyser des données géographiques.",
+    sentenceMeaning: "地理情報科学によって地理データを分析できます。"
+  },
+
+  {
+    word: "densité",
+    meaning: "密度",
+    sentence: "La densité de population est élevée dans le centre-ville.",
+    sentenceMeaning: "中心街では人口密度が高いです。"
+  },
+
+  {
+    word: "efficience",
+    meaning: "効率性",
+    sentence: "L'entreprise cherche à améliorer son efficience énergétique.",
+    sentenceMeaning: "その企業はエネルギー効率を改善しようとしています。"
+  },
+
+  {
+    word: "récompenser",
+    meaning: "褒賞する、報いる",
+    sentence: "Le concours récompense les projets les plus innovants.",
+    sentenceMeaning: "そのコンテストでは最も革新的なプロジェクトが表彰されます。"
+  },
+
+  {
+    word: "expérience",
+    meaning: "経験、実験",
+    sentence: "Cette expérience m'a permis de gagner en confiance.",
+    sentenceMeaning: "この経験によって私はより自信を持てるようになりました。"
+  },
+
+  {
+    word: "géoportail",
+    meaning: "地理情報ポータル",
+    sentence: "Le géoportail permet de consulter différentes cartes.",
+    sentenceMeaning: "地理情報ポータルではさまざまな地図を閲覧できます。"
+  },
+
+  {
+    word: "rejoindre",
+    meaning: "合流する、参加する",
+    sentence: "Elle souhaite rejoindre notre équipe l'année prochaine.",
+    sentenceMeaning: "彼女は来年私たちのチームに加わりたいと考えています。"
+  },
+
+  {
+    word: "cartographe",
+    meaning: "地図製作者",
+    sentence: "Le cartographe prépare une nouvelle carte de la région.",
+    sentenceMeaning: "その地図製作者は地域の新しい地図を作成しています。"
+  },
+
+  {
+    word: "candidature",
+    meaning: "応募、立候補",
+    sentence: "J'ai envoyé ma candidature hier soir.",
+    sentenceMeaning: "私は昨夜応募書類を送りました。"
+  },
+
+  {
+    word: "invité",
+    meaning: "招待客、ゲスト",
+    sentence: "Notre invité arrivera vers dix-huit heures.",
+    sentenceMeaning: "私たちのゲストは18時ごろ到着します。"
+  },
+
+  {
+    word: "comparer",
+    meaning: "比較する",
+    sentence: "Il est utile de comparer plusieurs options avant de choisir.",
+    sentenceMeaning: "選ぶ前に複数の選択肢を比較すると役立ちます。"
+  },
+
+  {
+    word: "abonné",
+    meaning: "購読者、加入者",
+    sentence: "Le service compte plus d'un million d'abonnés.",
+    sentenceMeaning: "そのサービスには100万人以上の加入者がいます。"
+  },
+
+  {
+    word: "nomination",
+    meaning: "任命、指名",
+    sentence: "Sa nomination sera annoncée demain.",
+    sentenceMeaning: "彼の任命は明日発表されます。"
+  },
+
+  {
+    word: "municipal",
+    meaning: "市の、市営の",
+    sentence: "La bibliothèque municipale ferme à dix-huit heures.",
+    sentenceMeaning: "市立図書館は18時に閉館します。"
+  },
+
+  {
+    word: "zoologie",
+    meaning: "動物学",
+    sentence: "Elle étudie la zoologie à l'université.",
+    sentenceMeaning: "彼女は大学で動物学を学んでいます。"
+  },
+
+  {
+    word: "botanique",
+    meaning: "植物学、植物の",
+    sentence: "Nous avons visité un magnifique jardin botanique.",
+    sentenceMeaning: "私たちは美しい植物園を訪れました。"
+  },
+
+  {
+    word: "plante",
+    meaning: "植物",
+    sentence: "Cette plante pousse bien dans les régions chaudes.",
+    sentenceMeaning: "この植物は暖かい地域でよく育ちます。"
+  },
+
+  {
+    word: "sexualité",
+    meaning: "セクシュアリティ、性",
+    sentence: "L'école propose des cours d'éducation à la sexualité.",
+    sentenceMeaning: "学校では性教育の授業を行っています。"
+  },
+
+  {
+    word: "sexologie",
+    meaning: "性科学、性医学",
+    sentence: "La sexologie étudie différents aspects de la sexualité humaine.",
+    sentenceMeaning: "性科学は人間の性に関するさまざまな側面を研究します。"
+  },
+
+  {
+    word: "spéléologie",
+    meaning: "洞窟学、洞窟探検",
+    sentence: "Il pratique la spéléologie pendant ses vacances.",
+    sentenceMeaning: "彼は休暇中に洞窟探検をしています。"
+  },
+
+  {
+    word: "espagnol",
+    meaning: "スペインの、スペイン語",
+    sentence: "Elle parle couramment espagnol.",
+    sentenceMeaning: "彼女はスペイン語を流暢に話します。"
+  },
+
+  {
+    word: "japonais",
+    meaning: "日本の、日本人、日本語",
+    sentence: "Plusieurs étudiants japonais participent au programme.",
+    sentenceMeaning: "複数の日本人学生がそのプログラムに参加しています。"
+  },
+
+  {
+    word: "littérature",
+    meaning: "文学",
+    sentence: "Je m'intéresse à la littérature française contemporaine.",
+    sentenceMeaning: "私は現代フランス文学に興味があります。"
+  },
+
+  {
+    word: "mythologie",
+    meaning: "神話",
+    sentence: "Il aime lire des livres sur la mythologie grecque.",
+    sentenceMeaning: "彼はギリシャ神話についての本を読むのが好きです。"
+  },
+
+  {
+    word: "basque",
+    meaning: "バスクの、バスク人、バスク語",
+    sentence: "La culture basque possède une longue histoire.",
+    sentenceMeaning: "バスク文化には長い歴史があります。"
+  },
+
+  {
+    word: "croisade",
+    meaning: "十字軍、運動",
+    sentence: "Ce musée présente plusieurs objets datant des croisades.",
+    sentenceMeaning: "この博物館では十字軍時代の品々を展示しています。"
+  },
+
+  {
+    word: "occidental",
+    meaning: "西洋の、西部の",
+    sentence: "Cette idée s'est largement diffusée dans le monde occidental.",
+    sentenceMeaning: "この考えは西洋世界に広く普及しました。"
+  },
+
+  {
+    word: "footballeur",
+    meaning: "サッカー選手",
+    sentence: "Il rêvait de devenir footballeur professionnel.",
+    sentenceMeaning: "彼はプロのサッカー選手になることを夢見ていました。"
+  },
+
+  {
+    word: "signaler",
+    meaning: "知らせる、報告する",
+    sentence: "Veuillez signaler tout problème au personnel.",
+    sentenceMeaning: "問題があれば職員に知らせてください。"
+  },
+
+  {
+    word: "diplomatie",
+    meaning: "外交",
+    sentence: "La diplomatie joue un rôle important dans la résolution des conflits.",
+    sentenceMeaning: "外交は紛争解決において重要な役割を果たします。"
+  },
+
+  {
+    word: "perspective",
+    meaning: "見通し、観点",
+    sentence: "Cette expérience a changé ma perspective sur le monde.",
+    sentenceMeaning: "この経験によって私の世界の見方が変わりました。"
+  },
+
+  {
+    word: "chronologique",
+    meaning: "年代順の、時系列の",
+    sentence: "Les événements sont présentés dans l'ordre chronologique.",
+    sentenceMeaning: "出来事は時系列順に紹介されています。"
+  },
+
+  {
+    word: "pesticide",
+    meaning: "農薬",
+    sentence: "Les agriculteurs cherchent à réduire l'utilisation des pesticides.",
+    sentenceMeaning: "農家は農薬の使用を減らそうとしています。"
+  },
+
+  {
+    word: "norme",
+    meaning: "基準、規格",
+    sentence: "Ce produit respecte les normes européennes.",
+    sentenceMeaning: "この製品はヨーロッパの基準を満たしています。"
+  },
+
+  {
+    word: "applicable",
+    meaning: "適用できる、適用される",
+    sentence: "Cette règle est applicable à tous les employés.",
+    sentenceMeaning: "この規則はすべての従業員に適用されます。"
+  },
+
+  {
+    word: "accorder",
+    meaning: "与える、認める",
+    sentence: "L'université accorde une aide financière aux étudiants.",
+    sentenceMeaning: "大学は学生に経済的支援を提供しています。"
+  },
+
+  {
+    word: "genre",
+    meaning: "種類、ジャンル、ジェンダー",
+    sentence: "Quel genre de musique préférez-vous ?",
+    sentenceMeaning: "どんなジャンルの音楽が好きですか？"
+  },
+
+  {
+    word: "instaurer",
+    meaning: "導入する、設ける",
+    sentence: "La ville a instauré de nouvelles règles de circulation.",
+    sentenceMeaning: "市は新しい交通規則を導入しました。"
+  },
+
+  {
+    word: "commettre",
+    meaning: "犯す",
+    sentence: "Tout le monde peut commettre des erreurs.",
+    sentenceMeaning: "誰でも間違いを犯すことがあります。"
+  },
+
+  {
+    word: "considérer",
+    meaning: "考慮する、見なす",
+    sentence: "Il faut considérer toutes les possibilités.",
+    sentenceMeaning: "すべての可能性を考慮する必要があります。"
+  },
+
+  {
+    word: "globalement",
+    meaning: "全体的に、おおむね",
+    sentence: "Globalement, les résultats sont satisfaisants.",
+    sentenceMeaning: "全体的に見て、結果は満足できるものです。"
+  },
+
+  {
+    word: "équilibre",
+    meaning: "バランス、均衡",
+    sentence: "Il est important de trouver un équilibre entre travail et repos.",
+    sentenceMeaning: "仕事と休息のバランスを取ることが重要です。"
+  },
+
+  {
+    word: "audiovisuel",
+    meaning: "視聴覚の、映像・放送の",
+    sentence: "Elle souhaite travailler dans le secteur audiovisuel.",
+    sentenceMeaning: "彼女は映像・放送業界で働きたいと考えています。"
+  },
+
+  {
+    word: "cycle",
+    meaning: "周期、サイクル、課程",
+    sentence: "Ce programme couvre l'ensemble du cycle universitaire.",
+    sentenceMeaning: "このプログラムは大学課程全体を対象としています。"
+  },
+
+  {
+    word: "pluriannuel",
+    meaning: "複数年にわたる",
+    sentence: "Le gouvernement a adopté un plan pluriannuel.",
+    sentenceMeaning: "政府は複数年計画を採択しました。"
+  },
+
+  {
+    word: "lycéen",
+    meaning: "高校生",
+    sentence: "De nombreux lycéens participent à cette journée d'orientation.",
+    sentenceMeaning: "多くの高校生がこの進路説明会に参加しています。"
+  },
+
+  {
+    word: "initial",
+    meaning: "最初の、初期の",
+    sentence: "Le coût initial du projet était trop élevé.",
+    sentenceMeaning: "そのプロジェクトの当初の費用は高すぎました。"
+  },
+
+  {
+    word: "alimenter",
+    meaning: "供給する、話題を提供する",
+    sentence: "Les panneaux solaires alimentent le bâtiment en électricité.",
+    sentenceMeaning: "太陽光パネルが建物に電力を供給しています。"
+  },
+
+  {
+    word: "détection",
+    meaning: "検出、発見",
+    sentence: "La détection précoce permet de limiter les risques.",
+    sentenceMeaning: "早期発見によってリスクを抑えることができます。"
+  },
+
+  {
+    word: "rapprochement",
+    meaning: "接近、関係改善",
+    sentence: "On observe un rapprochement entre les deux pays.",
+    sentenceMeaning: "両国の関係改善が見られます。"
+  },
+
+  {
+    word: "ampleur",
+    meaning: "規模、大きさ",
+    sentence: "Personne n'avait prévu l'ampleur de la crise.",
+    sentenceMeaning: "誰も危機の規模を予想していませんでした。"
+  },
+
+  {
+    word: "animation",
+    meaning: "イベント、活動、アニメーション",
+    sentence: "Des animations sont organisées pour les enfants.",
+    sentenceMeaning: "子ども向けのイベントが開催されています。"
+  },
+
+  {
+    word: "adoption",
+    meaning: "採択、導入、養子縁組",
+    sentence: "L'adoption de cette mesure a provoqué un débat.",
+    sentenceMeaning: "この措置の採択は議論を引き起こしました。"
+  },
+
+  {
+    word: "consommer",
+    meaning: "消費する",
+    sentence: "Nous essayons de consommer moins d'énergie.",
+    sentenceMeaning: "私たちはエネルギー消費を減らそうとしています。"
+  },
+
+  {
+    word: "circulation",
+    meaning: "交通、循環",
+    sentence: "La circulation est très dense ce matin.",
+    sentenceMeaning: "今朝は交通量がとても多いです。"
+  },
+
+  {
+    word: "induire",
+    meaning: "引き起こす、もたらす",
+    sentence: "Cette décision pourrait induire des coûts supplémentaires.",
+    sentenceMeaning: "この決定は追加費用をもたらす可能性があります。"
+  },
+
+  {
+    word: "susciter",
+    meaning: "引き起こす、呼び起こす",
+    sentence: "Cette annonce a suscité de nombreuses réactions.",
+    sentenceMeaning: "この発表は多くの反応を引き起こしました。"
+  },
+
+  {
+    word: "affirmer",
+    meaning: "断言する、主張する",
+    sentence: "Le chercheur affirme que cette méthode est efficace.",
+    sentenceMeaning: "その研究者はこの方法が効果的だと主張しています。"
+  },
+
+  {
+    word: "privilégier",
+    meaning: "優先する、重視する",
+    sentence: "Je préfère privilégier les transports en commun.",
+    sentenceMeaning: "私は公共交通を優先して利用したいです。"
+  },
+
+  {
+    word: "diffuser",
+    meaning: "放送する、広める",
+    sentence: "La chaîne diffusera le documentaire ce soir.",
+    sentenceMeaning: "そのテレビ局は今夜ドキュメンタリーを放送します。"
+  },
+
+  {
+    word: "simulation",
+    meaning: "シミュレーション",
+    sentence: "Nous avons réalisé une simulation avant l'expérience.",
+    sentenceMeaning: "私たちは実験前にシミュレーションを行いました。"
+  },
+
+  {
+    word: "diffus",
+    meaning: "拡散した、漠然とした",
+    sentence: "Une lumière diffuse entre par la fenêtre.",
+    sentenceMeaning: "柔らかく拡散した光が窓から入ってきます。"
+  },
+
+  {
+    word: "promotion",
+    meaning: "昇進、促進、学年",
+    sentence: "Elle a obtenu une promotion après trois ans.",
+    sentenceMeaning: "彼女は3年後に昇進しました。"
+  },
+
+  {
+    word: "plateforme",
+    meaning: "プラットフォーム",
+    sentence: "La plateforme permet de partager des documents.",
+    sentenceMeaning: "そのプラットフォームでは文書を共有できます。"
+  },
+
+  {
+    word: "répercussion",
+    meaning: "影響、波及",
+    sentence: "La hausse des prix aura des répercussions sur les ménages.",
+    sentenceMeaning: "物価上昇は家庭に影響を与えるでしょう。"
+  },
+
+  {
+    word: "quiz",
+    meaning: "クイズ",
+    sentence: "Nous avons fait un quiz de vocabulaire en classe.",
+    sentenceMeaning: "私たちは授業で語彙クイズをしました。"
+  },
+
+  {
+    word: "boussole",
+    meaning: "方位磁針、コンパス",
+    sentence: "Nous avons utilisé une boussole pendant la randonnée.",
+    sentenceMeaning: "私たちはハイキング中にコンパスを使いました。"
+  },
+
+  {
+    word: "distinction",
+    meaning: "区別、栄誉",
+    sentence: "Il faut faire une distinction entre les deux notions.",
+    sentenceMeaning: "その2つの概念を区別する必要があります。"
+  },
+
+  {
+    word: "complémentaire",
+    meaning: "補完的な",
+    sentence: "Ces deux méthodes sont complémentaires.",
+    sentenceMeaning: "この2つの方法は互いに補完し合っています。"
+  },
+
+  {
+    word: "inspecteur",
+    meaning: "検査官、監察官",
+    sentence: "Un inspecteur viendra examiner les installations.",
+    sentenceMeaning: "検査官が設備を確認しに来ます。"
+  },
+
+  {
+    word: "calcul",
+    meaning: "計算",
+    sentence: "J'ai vérifié mon calcul deux fois.",
+    sentenceMeaning: "私は計算を2回確認しました。"
+  },
+
+  {
+    word: "transformer",
+    meaning: "変える、変革する",
+    sentence: "Le numérique transforme notre manière de travailler.",
+    sentenceMeaning: "デジタル技術は私たちの働き方を変えています。"
+  },
+
+  {
+    word: "échanger",
+    meaning: "交換する、交流する",
+    sentence: "Nous échangeons souvent des idées après les cours.",
+    sentenceMeaning: "私たちは授業後によく意見交換をします。"
+  },
+
+  {
+    word: "attribution",
+    meaning: "付与、割り当て、権限",
+    sentence: "L'attribution des bourses aura lieu en septembre.",
+    sentenceMeaning: "奨学金の割り当ては9月に行われます。"
+  },
+
+  {
+    word: "pilote",
+    meaning: "操縦士、試験的な",
+    sentence: "Une phase pilote commencera dans trois villes.",
+    sentenceMeaning: "3つの都市で試験段階が始まります。"
+  },
+
+  {
+    word: "contrôler",
+    meaning: "確認する、管理する",
+    sentence: "Les agents contrôlent les billets dans le train.",
+    sentenceMeaning: "係員が列車内で切符を確認しています。"
+  },
+
+  {
+    word: "instruction",
+    meaning: "指示、教育、命令",
+    sentence: "Veuillez suivre les instructions affichées à l'écran.",
+    sentenceMeaning: "画面に表示される指示に従ってください。"
+  },
+
+  {
+    word: "terroriste",
+    meaning: "テロリスト、テロの",
+    sentence: "Les autorités cherchent à prévenir les attaques terroristes.",
+    sentenceMeaning: "当局はテロ攻撃を防ごうとしています。"
+  },
+
+  {
+    word: "approfondir",
+    meaning: "深める",
+    sentence: "Je voudrais approfondir mes connaissances en linguistique.",
+    sentenceMeaning: "私は言語学の知識をさらに深めたいです。"
+  },
+
+  {
+    word: "conception",
+    meaning: "設計、構想",
+    sentence: "La conception de l'application a pris plusieurs mois.",
+    sentenceMeaning: "そのアプリの設計には数か月かかりました。"
+  },
+
+  {
+    word: "délit",
+    meaning: "犯罪、軽犯罪",
+    sentence: "Ce comportement peut constituer un délit.",
+    sentenceMeaning: "この行為は犯罪に当たる可能性があります。"
+  },
+
+  {
+    word: "gouvernemental",
+    meaning: "政府の",
+    sentence: "Un nouveau programme gouvernemental sera lancé demain.",
+    sentenceMeaning: "新しい政府プログラムが明日開始されます。"
+  },
+
+  {
+    word: "fichier",
+    meaning: "ファイル",
+    sentence: "J'ai enregistré le fichier sur une clé USB.",
+    sentenceMeaning: "私はそのファイルをUSBメモリに保存しました。"
+  },
+
+  {
+    word: "désigner",
+    meaning: "指名する、示す",
+    sentence: "Le comité désignera son nouveau président demain.",
+    sentenceMeaning: "委員会は明日新しい会長を指名します。"
+  },
+
+  {
+    word: "bénéficier",
+    meaning: "恩恵を受ける",
+    sentence: "Les étudiants bénéficient d'une réduction.",
+    sentenceMeaning: "学生は割引を受けられます。"
+  },
+
+  {
+    word: "obligation",
+    meaning: "義務",
+    sentence: "Les entreprises ont l'obligation de protéger ces données.",
+    sentenceMeaning: "企業にはこれらのデータを保護する義務があります。"
+  },
+
+  {
+    word: "signalement",
+    meaning: "通報、報告",
+    sentence: "Vous pouvez faire un signalement en ligne.",
+    sentenceMeaning: "オンラインで通報することができます。"
+  },
+
+  {
+    word: "exclusivement",
+    meaning: "もっぱら、限定して",
+    sentence: "Ce service est exclusivement réservé aux étudiants.",
+    sentenceMeaning: "このサービスは学生専用です。"
+  },
+
+  {
+    word: "automatiquement",
+    meaning: "自動的に",
+    sentence: "Les données sont automatiquement sauvegardées.",
+    sentenceMeaning: "データは自動的に保存されます。"
+  },
+
+  {
+    word: "saisine",
+    meaning: "付託、申立て",
+    sentence: "La saisine du tribunal doit respecter certaines règles.",
+    sentenceMeaning: "裁判所への申立てには一定の規則を守る必要があります。"
+  },
+
+  {
+    word: "motif",
+    meaning: "理由、模様",
+    sentence: "Il n'a pas précisé le motif de son absence.",
+    sentenceMeaning: "彼は欠席の理由を明らかにしませんでした。"
+  },
+
+  {
+    word: "fonder",
+    meaning: "設立する、基づかせる",
+    sentence: "Ils ont fondé leur entreprise il y a cinq ans.",
+    sentenceMeaning: "彼らは5年前に会社を設立しました。"
+  },
+
+  {
+    word: "lisible",
+    meaning: "読みやすい",
+    sentence: "Utilisez une police suffisamment grande pour rendre le texte lisible.",
+    sentenceMeaning: "文章を読みやすくするため十分に大きなフォントを使ってください。"
+  },
+
+  {
+    word: "conforme",
+    meaning: "適合した、〜に沿った",
+    sentence: "Le bâtiment est conforme aux nouvelles normes.",
+    sentenceMeaning: "その建物は新しい基準に適合しています。"
+  },
+
+  {
+    word: "fonctionner",
+    meaning: "機能する、動く",
+    sentence: "Cette application fonctionne aussi hors ligne.",
+    sentenceMeaning: "このアプリはオフラインでも動作します。"
+  },
+
+  {
+    word: "fréquentation",
+    meaning: "利用者数、訪問者数",
+    sentence: "La fréquentation du musée a augmenté cette année.",
+    sentenceMeaning: "今年、美術館の来館者数が増えました。"
+  },
+
+  {
+    word: "navigation",
+    meaning: "航行、ナビゲーション",
+    sentence: "La nouvelle interface facilite la navigation sur le site.",
+    sentenceMeaning: "新しい画面設計によってサイト内を移動しやすくなりました。"
+  },
+
+  {
+    word: "automatique",
+    meaning: "自動の",
+    sentence: "La porte automatique s'ouvre quand quelqu'un approche.",
+    sentenceMeaning: "自動ドアは人が近づくと開きます。"
+  },
+
+  {
+    word: "masquer",
+    meaning: "隠す",
+    sentence: "Vous pouvez masquer cette information.",
+    sentenceMeaning: "この情報を非表示にできます。"
+  },
+
+  {
+    word: "malentendant",
+    meaning: "難聴の人",
+    sentence: "Des sous-titres sont disponibles pour les personnes malentendantes.",
+    sentenceMeaning: "難聴の方のために字幕が用意されています。"
+  },
+
+  {
+    word: "installer",
+    meaning: "設置する、インストールする",
+    sentence: "J'ai installé le logiciel sur mon ordinateur.",
+    sentenceMeaning: "私はパソコンにそのソフトをインストールしました。"
+  },
+
+  {
+    word: "bourse",
+    meaning: "奨学金、証券取引所",
+    sentence: "Elle a obtenu une bourse pour étudier à l'étranger.",
+    sentenceMeaning: "彼女は海外留学のための奨学金を獲得しました。"
+  },
+
+  {
+    word: "variété",
+    meaning: "多様性、種類",
+    sentence: "Le marché propose une grande variété de produits locaux.",
+    sentenceMeaning: "その市場ではさまざまな地元産品を販売しています。"
+  },
+
+  {
+    word: "vélo",
+    meaning: "自転車",
+    sentence: "Je vais souvent à l'université à vélo.",
+    sentenceMeaning: "私はよく自転車で大学へ行きます。"
+  },
+
+  {
+    word: "amateur",
+    meaning: "愛好家、アマチュア",
+    sentence: "Il est amateur de photographie.",
+    sentenceMeaning: "彼は写真愛好家です。"
+  },
+
+  {
+    word: "gastronomie",
+    meaning: "美食、食文化",
+    sentence: "La gastronomie française est connue dans le monde entier.",
+    sentenceMeaning: "フランスの食文化は世界中で知られています。"
+  },
+
+  {
+    word: "tournoi",
+    meaning: "大会、トーナメント",
+    sentence: "Notre équipe participera au tournoi samedi.",
+    sentenceMeaning: "私たちのチームは土曜日の大会に参加します。"
+  },
+
+  {
+    word: "tennis",
+    meaning: "テニス",
+    sentence: "Elle joue au tennis deux fois par semaine.",
+    sentenceMeaning: "彼女は週2回テニスをします。"
+  },
+
+  {
+    word: "rugby",
+    meaning: "ラグビー",
+    sentence: "Le rugby est très populaire dans certaines régions françaises.",
+    sentenceMeaning: "ラグビーはフランスの一部地域でとても人気があります。"
+  },
+
+  {
+    word: "trésor",
+    meaning: "宝、財宝",
+    sentence: "Ce manuscrit est considéré comme un trésor national.",
+    sentenceMeaning: "この写本は国の宝と見なされています。"
+  },
+
+  {
+    word: "aborder",
+    meaning: "取り上げる、近づく",
+    sentence: "Le professeur abordera ce sujet demain.",
+    sentenceMeaning: "先生は明日この話題を取り上げます。"
+  },
+
+  {
+    word: "fréquence",
+    meaning: "頻度、周波数",
+    sentence: "La fréquence des trains augmente aux heures de pointe.",
+    sentenceMeaning: "ラッシュ時には列車の運行頻度が増えます。"
+  },
+
+  {
+    word: "explication",
+    meaning: "説明",
+    sentence: "Votre explication est très claire.",
+    sentenceMeaning: "あなたの説明はとても分かりやすいです。"
+  },
+
+  {
+    word: "problématique",
+    meaning: "問題点、課題",
+    sentence: "Cette étude porte sur une problématique environnementale.",
+    sentenceMeaning: "この研究は環境上の課題を扱っています。"
+  },
+
+  {
+    word: "intégral",
+    meaning: "完全な、全体の",
+    sentence: "Le texte intégral est disponible en ligne.",
+    sentenceMeaning: "全文はオンラインで閲覧できます。"
+  },
+
+  {
+    word: "clôture",
+    meaning: "終了、締め切り、柵",
+    sentence: "La clôture des inscriptions est fixée au 30 septembre.",
+    sentenceMeaning: "申し込みの締め切りは9月30日です。"
+  },
+
+  {
+    word: "renouvellement",
+    meaning: "更新、刷新",
+    sentence: "Le renouvellement du passeport peut être fait en ligne.",
+    sentenceMeaning: "パスポートの更新はオンラインで行えます。"
+  },
+
+  {
+    word: "connexion",
+    meaning: "接続、ログイン",
+    sentence: "La connexion Internet est instable aujourd'hui.",
+    sentenceMeaning: "今日はインターネット接続が不安定です。"
+  },
+
+  {
+    word: "générer",
+    meaning: "生み出す、生成する",
+    sentence: "Ce programme peut générer automatiquement un rapport.",
+    sentenceMeaning: "このプログラムは自動的に報告書を生成できます。"
+  },
+
+  {
+    word: "conformément",
+    meaning: "〜に従って",
+    sentence: "Les données sont traitées conformément à la loi.",
+    sentenceMeaning: "データは法律に従って処理されます。"
+  },
+
+  {
+    word: "accessibilité",
+    meaning: "アクセスのしやすさ、利用しやすさ",
+    sentence: "L'accessibilité des transports publics doit être améliorée.",
+    sentenceMeaning: "公共交通の利用しやすさを改善する必要があります。"
+  },
+
+  {
+    word: "multiple",
+    meaning: "複数の、多様な",
+    sentence: "Cette décision peut avoir de multiples conséquences.",
+    sentenceMeaning: "この決定はさまざまな影響を及ぼす可能性があります。"
+  },
+
+  {
+    word: "centaine",
+    meaning: "約100、100ほど",
+    sentence: "Une centaine de personnes ont participé à l'événement.",
+    sentenceMeaning: "約100人がそのイベントに参加しました。"
+  },
+
+  {
+    word: "répartir",
+    meaning: "分配する、配置する",
+    sentence: "Les participants sont répartis en cinq groupes.",
+    sentenceMeaning: "参加者は5つのグループに分けられています。"
+  },
+
+  {
+    word: "stand",
+    meaning: "ブース、売店",
+    sentence: "Notre université aura un stand au salon.",
+    sentenceMeaning: "私たちの大学は展示会にブースを出します。"
+  },
+
+  {
+    word: "curieux",
+    meaning: "好奇心の強い、興味深い",
+    sentence: "Les enfants sont naturellement curieux.",
+    sentenceMeaning: "子どもたちは自然と好奇心が旺盛です。"
+  },
+
+  {
+    word: "fermer",
+    meaning: "閉める、閉鎖する",
+    sentence: "N'oubliez pas de fermer la fenêtre.",
+    sentenceMeaning: "窓を閉めるのを忘れないでください。"
+  },
+
+  {
+    word: "val",
+    meaning: "谷",
+    sentence: "Le village est situé dans un petit val.",
+    sentenceMeaning: "その村は小さな谷に位置しています。"
+  },
+
+  {
+    word: "Caen",
+    meaning: "カーン（フランスの都市）",
+    sentence: "Caen se trouve dans le nord-ouest de la France.",
+    sentenceMeaning: "カーンはフランス北西部にあります。"
+  },
+
+  {
+    word: "Le Havre",
+    meaning: "ル・アーヴル（フランスの都市）",
+    sentence: "Le Havre est une importante ville portuaire.",
+    sentenceMeaning: "ル・アーヴルは重要な港湾都市です。"
+  },
+
+  {
+    word: "Aquitaine",
+    meaning: "アキテーヌ",
+    sentence: "L'Aquitaine est connue pour ses paysages variés.",
+    sentenceMeaning: "アキテーヌは多様な景観で知られています。"
+  },
+
+  {
+    word: "Laval",
+    meaning: "ラヴァル（フランスの都市）",
+    sentence: "Nous avons passé une journée à Laval.",
+    sentenceMeaning: "私たちはラヴァルで一日過ごしました。"
+  },
+
+  {
+    word: "informel",
+    meaning: "非公式の、くだけた",
+    sentence: "Nous avons eu une discussion informelle après la réunion.",
+    sentenceMeaning: "私たちは会議後に非公式な話し合いをしました。"
+  },
+
+  {
+    word: "œuvrer",
+    meaning: "尽力する、取り組む",
+    sentence: "Cette association œuvre pour la protection de l'environnement.",
+    sentenceMeaning: "この団体は環境保護のために活動しています。"
+  },
+
+  {
+    word: "consacrer",
+    meaning: "捧げる、充てる",
+    sentence: "Je consacre deux heures par jour à l'étude des langues.",
+    sentenceMeaning: "私は毎日2時間を語学学習に充てています。"
+  },
+
+  {
+    word: "croissant",
+    meaning: "増加する、成長する",
+    sentence: "La demande est en croissance constante et croissante.",
+    sentenceMeaning: "需要は継続的に増加しています。"
+  },
+
+  {
+    word: "refléter",
+    meaning: "反映する、映す",
+    sentence: "Ces résultats reflètent les attentes des étudiants.",
+    sentenceMeaning: "これらの結果は学生の期待を反映しています。"
+  },
+
+  {
+    word: "vocation",
+    meaning: "使命、適性、目的",
+    sentence: "Ce centre a vocation à soutenir les jeunes entrepreneurs.",
+    sentenceMeaning: "このセンターは若い起業家を支援することを目的としています。"
+  },
+
+  {
+    word: "report",
+    meaning: "延期、繰り越し",
+    sentence: "Le report de la réunion a été annoncé ce matin.",
+    sentenceMeaning: "会議の延期が今朝発表されました。"
+  },
+
+  {
+    word: "coûteux",
+    meaning: "費用のかかる",
+    sentence: "Cette solution est efficace mais coûteuse.",
+    sentenceMeaning: "この解決策は効果的ですが費用がかかります。"
+  },
+
+  {
+    word: "avancement",
+    meaning: "進捗、進展",
+    sentence: "Nous faisons le point sur l'avancement du projet chaque semaine.",
+    sentenceMeaning: "私たちは毎週プロジェクトの進捗を確認しています。"
+  },
+
+  {
+    word: "déclarer",
+    meaning: "申告する、宣言する",
+    sentence: "Vous devez déclarer vos revenus chaque année.",
+    sentenceMeaning: "毎年所得を申告しなければなりません。"
+  },
+
+  {
+    word: "résilience",
+    meaning: "回復力、レジリエンス",
+    sentence: "La résilience des villes face aux catastrophes devient essentielle.",
+    sentenceMeaning: "災害に対する都市の回復力が重要になっています。"
+  },
+
+  {
+    word: "allier",
+    meaning: "組み合わせる",
+    sentence: "Ce projet cherche à allier tradition et innovation.",
+    sentenceMeaning: "このプロジェクトは伝統と革新を組み合わせようとしています。"
+  },
+
+  {
+    word: "composer",
+    meaning: "構成する、作曲する",
+    sentence: "L'équipe est composée de dix chercheurs.",
+    sentenceMeaning: "チームは10人の研究者で構成されています。"
+  },
+
+  {
+    word: "financer",
+    meaning: "資金を提供する",
+    sentence: "La région finance plusieurs projets culturels.",
+    sentenceMeaning: "その地域はいくつかの文化プロジェクトに資金を提供しています。"
+  },
+
+  {
+    word: "empreinte",
+    meaning: "跡、足跡、フットプリント",
+    sentence: "Nous devons réduire notre empreinte carbone.",
+    sentenceMeaning: "私たちはカーボンフットプリントを減らさなければなりません。"
+  },
+
+  {
+    word: "lire",
+    meaning: "読む",
+    sentence: "Je lis quelques pages en français chaque soir.",
+    sentenceMeaning: "私は毎晩フランス語で数ページ読んでいます。"
+  },
+
+  {
+    word: "découvrir",
+    meaning: "発見する、知る",
+    sentence: "J'aimerais découvrir de nouvelles cultures.",
+    sentenceMeaning: "私は新しい文化に触れてみたいです。"
+  },
+
+  {
+    word: "thèse",
+    meaning: "博士論文、主張",
+    sentence: "Elle prépare une thèse sur l'intelligence artificielle.",
+    sentenceMeaning: "彼女は人工知能について博士論文を書いています。"
+  },
+
+  {
+    word: "innover",
+    meaning: "革新する",
+    sentence: "Les entreprises doivent constamment innover.",
+    sentenceMeaning: "企業は継続的に革新しなければなりません。"
+  },
+
+  {
+    word: "encourager",
+    meaning: "励ます、促進する",
+    sentence: "Les enseignants encouragent les étudiants à poser des questions.",
+    sentenceMeaning: "教師たちは学生に質問するよう促しています。"
+  },
+
+  {
+    word: "comète",
+    meaning: "彗星",
+    sentence: "Les astronomes observent une nouvelle comète.",
+    sentenceMeaning: "天文学者たちは新しい彗星を観測しています。"
+  },
+
+  {
+    word: "fonctionnaire",
+    meaning: "公務員",
+    sentence: "Elle travaille comme fonctionnaire depuis dix ans.",
+    sentenceMeaning: "彼女は10年間公務員として働いています。"
+  },
+
+  {
+    word: "laïcité",
+    meaning: "政教分離、ライシテ",
+    sentence: "La laïcité occupe une place importante dans le débat public français.",
+    sentenceMeaning: "ライシテはフランスの公共的議論で重要な位置を占めています。"
+  },
+
+  {
+    word: "partenarial",
+    meaning: "パートナーシップの、連携による",
+    sentence: "Le projet repose sur une démarche partenariale.",
+    sentenceMeaning: "そのプロジェクトは連携型の取り組みに基づいています。"
+  },
+
+  {
+    word: "instrument",
+    meaning: "道具、楽器、手段",
+    sentence: "La loi constitue un instrument important de protection.",
+    sentenceMeaning: "法律は重要な保護手段となっています。"
+  },
+
+  {
+    word: "télescope",
+    meaning: "望遠鏡",
+    sentence: "Ils observent les étoiles avec un télescope.",
+    sentenceMeaning: "彼らは望遠鏡で星を観察しています。"
+  },
+
+  {
+    word: "accélérateur",
+    meaning: "加速器、促進装置",
+    sentence: "Le laboratoire possède un accélérateur de particules.",
+    sentenceMeaning: "その研究所には粒子加速器があります。"
+  },
+
+  {
+    word: "bibliothèque",
+    meaning: "図書館",
+    sentence: "Je travaille souvent à la bibliothèque universitaire.",
+    sentenceMeaning: "私はよく大学図書館で勉強します。"
+  },
+
+  {
+    word: "chimie",
+    meaning: "化学",
+    sentence: "Elle étudie la chimie depuis trois ans.",
+    sentenceMeaning: "彼女は3年間化学を学んでいます。"
+  },
+
+  {
+    word: "ensemble",
+    meaning: "一緒に、全体",
+    sentence: "Nous devons travailler ensemble pour résoudre ce problème.",
+    sentenceMeaning: "この問題を解決するために私たちは協力しなければなりません。"
+  },
+
+  {
+    word: "envergure",
+    meaning: "規模、重要性",
+    sentence: "Il s'agit d'un projet international de grande envergure.",
+    sentenceMeaning: "これは大規模な国際プロジェクトです。"
+  },
+
+  {
+    word: "préciser",
+    meaning: "明確にする、詳しく述べる",
+    sentence: "Pouvez-vous préciser votre question ?",
+    sentenceMeaning: "質問をもう少し具体的にしてもらえますか？"
+  },
+
+  {
+    word: "citer",
+    meaning: "引用する、挙げる",
+    sentence: "Vous devez citer vos sources dans le rapport.",
+    sentenceMeaning: "報告書では情報源を明記しなければなりません。"
+  },
+
+  {
+    word: "biodiversité",
+    meaning: "生物多様性",
+    sentence: "La biodiversité est menacée par le changement climatique.",
+    sentenceMeaning: "生物多様性は気候変動によって脅かされています。"
+  },
+
+  {
+    word: "logiciel",
+    meaning: "ソフトウェア",
+    sentence: "Ce logiciel permet d'analyser de grandes quantités de données.",
+    sentenceMeaning: "このソフトウェアでは大量のデータを分析できます。"
+  },
+
+  {
+    word: "consortium",
+    meaning: "企業・組織連合、コンソーシアム",
+    sentence: "Un consortium international finance cette recherche.",
+    sentenceMeaning: "国際的な組織連合がこの研究に資金を提供しています。"
+  },
+
+  {
+    word: "virus",
+    meaning: "ウイルス",
+    sentence: "Ce virus se transmet rapidement.",
+    sentenceMeaning: "このウイルスは急速に広がります。"
+  },
+
+  {
+    word: "interne",
+    meaning: "内部の、社内の",
+    sentence: "Le document est réservé à un usage interne.",
+    sentenceMeaning: "この文書は内部利用に限られています。"
+  },
+
+  {
+    word: "décisif",
+    meaning: "決定的な",
+    sentence: "Cette rencontre a joué un rôle décisif dans sa carrière.",
+    sentenceMeaning: "この出会いは彼のキャリアで決定的な役割を果たしました。"
+  },
+
+  {
+    word: "exécutif",
+    meaning: "行政の、執行部",
+    sentence: "Le pouvoir exécutif est chargé d'appliquer les lois.",
+    sentenceMeaning: "行政権は法律を執行する役割を担っています。"
+  },
+
+  {
+    word: "cheffe",
+    meaning: "女性責任者、女性の長",
+    sentence: "Elle est devenue cheffe de projet cette année.",
+    sentenceMeaning: "彼女は今年プロジェクトリーダーになりました。"
+  },
+
+  {
+    word: "microbiologie",
+    meaning: "微生物学",
+    sentence: "Il travaille dans un laboratoire de microbiologie.",
+    sentenceMeaning: "彼は微生物学の研究室で働いています。"
+  },
+
+  {
+    word: "psychiatrie",
+    meaning: "精神医学",
+    sentence: "Elle souhaite se spécialiser en psychiatrie.",
+    sentenceMeaning: "彼女は精神医学を専門にしたいと考えています。"
+  },
+
+  {
+    word: "diriger",
+    meaning: "指揮する、運営する",
+    sentence: "Elle dirige une équipe de vingt personnes.",
+    sentenceMeaning: "彼女は20人のチームを率いています。"
+  },
+
+  {
+    word: "modélisation",
+    meaning: "モデル化",
+    sentence: "La modélisation permet de prévoir différents scénarios.",
+    sentenceMeaning: "モデル化によってさまざまなシナリオを予測できます。"
+  },
+
+  {
+    word: "regroupement",
+    meaning: "集合、統合",
+    sentence: "Le regroupement des services permettra de réduire les coûts.",
+    sentenceMeaning: "サービスの統合によって費用を削減できます。"
+  },
+
+  {
+    word: "réalisation",
+    meaning: "実現、制作、成果",
+    sentence: "La réalisation de ce projet prendra deux ans.",
+    sentenceMeaning: "このプロジェクトの実現には2年かかります。"
+  },
+
+  {
+    word: "stocker",
+    meaning: "保存する、保管する",
+    sentence: "Les données sont stockées sur un serveur sécurisé.",
+    sentenceMeaning: "データは安全なサーバーに保存されています。"
+  },
+
+  {
+    word: "totalité",
+    meaning: "全体、全部",
+    sentence: "La totalité du rapport est disponible en ligne.",
+    sentenceMeaning: "報告書全体をオンラインで閲覧できます。"
+  },
+
+  {
+    word: "héberger",
+    meaning: "宿泊させる、ホストする",
+    sentence: "Ce serveur héberge plusieurs sites Internet.",
+    sentenceMeaning: "このサーバーはいくつかのウェブサイトをホストしています。"
+  },
+
+  {
+    word: "baie",
+    meaning: "湾",
+    sentence: "La ville offre une belle vue sur la baie.",
+    sentenceMeaning: "その都市からは湾の美しい景色が見えます。"
+  },
+
+  {
+    word: "recenser",
+    meaning: "数える、一覧化する",
+    sentence: "L'étude recense plus de cinq cents espèces.",
+    sentenceMeaning: "その研究では500種以上が記録されています。"
+  },
+
+  {
+    word: "contemporain",
+    meaning: "現代の、同時代の",
+    sentence: "Je m'intéresse à l'art contemporain.",
+    sentenceMeaning: "私は現代美術に興味があります。"
+  },
+
+  {
+    word: "pêche",
+    meaning: "漁業、釣り",
+    sentence: "La pêche constitue une activité importante dans cette région.",
+    sentenceMeaning: "漁業はこの地域の重要な産業です。"
+  },
+
+  {
+    word: "printemps",
+    meaning: "春",
+    sentence: "Les fleurs commencent à apparaître au printemps.",
+    sentenceMeaning: "春になると花が咲き始めます。"
+  },
+
+  {
+    word: "coalition",
+    meaning: "連立、連合",
+    sentence: "Plusieurs partis ont formé une coalition.",
+    sentenceMeaning: "複数の政党が連立を組みました。"
+  },
+
+  {
+    word: "survenir",
+    meaning: "起こる、発生する",
+    sentence: "Un problème peut survenir à tout moment.",
+    sentenceMeaning: "問題はいつでも発生する可能性があります。"
+  },
+
+  {
+    word: "journaliste",
+    meaning: "ジャーナリスト、記者",
+    sentence: "La journaliste a interviewé plusieurs chercheurs.",
+    sentenceMeaning: "その記者は複数の研究者にインタビューしました。"
+  },
+
+  {
+    word: "exposer",
+    meaning: "展示する、説明する、さらす",
+    sentence: "Elle a clairement exposé son point de vue.",
+    sentenceMeaning: "彼女は自分の考えを明確に説明しました。"
+  },
+
+  {
+    word: "définition",
+    meaning: "定義",
+    sentence: "Je cherche la définition de ce mot.",
+    sentenceMeaning: "私はこの単語の定義を調べています。"
+  },
+
+  {
+    word: "voler",
+    meaning: "飛ぶ、盗む",
+    sentence: "Les oiseaux volent au-dessus du lac.",
+    sentenceMeaning: "鳥たちが湖の上を飛んでいます。"
+  },
+
+  {
+    word: "voter",
+    meaning: "投票する",
+    sentence: "Les citoyens voteront dimanche.",
+    sentenceMeaning: "市民は日曜日に投票します。"
+  },
+
+  {
+    word: "initialement",
+    meaning: "当初、最初は",
+    sentence: "Le projet était initialement prévu pour juin.",
+    sentenceMeaning: "そのプロジェクトは当初6月に予定されていました。"
+  },
+
+  {
+    word: "détroit",
+    meaning: "海峡",
+    sentence: "Ce détroit sépare les deux territoires.",
+    sentenceMeaning: "この海峡は2つの地域を隔てています。"
+  },
+
+  {
+    word: "israélien",
+    meaning: "イスラエルの、イスラエル人",
+    sentence: "Elle a rencontré un chercheur israélien lors du congrès.",
+    sentenceMeaning: "彼女は学会でイスラエル人研究者に会いました。"
+  },
+
+  {
+    word: "badminton",
+    meaning: "バドミントン",
+    sentence: "Nous jouons au badminton après les cours.",
+    sentenceMeaning: "私たちは授業後にバドミントンをします。"
+  },
+
+  {
+    word: "nécrologie",
+    meaning: "訃報、追悼記事",
+    sentence: "Le journal a publié une nécrologie de l'écrivain.",
+    sentenceMeaning: "新聞はその作家の追悼記事を掲載しました。"
+  },
+
+  {
+    word: "exécuter",
+    meaning: "実行する",
+    sentence: "Le programme exécute automatiquement cette commande.",
+    sentenceMeaning: "プログラムはこのコマンドを自動的に実行します。"
+  },
+
+  {
+    word: "multilingue",
+    meaning: "多言語の",
+    sentence: "Le site est disponible en version multilingue.",
+    sentenceMeaning: "そのサイトは多言語版が用意されています。"
+  },
+
+  {
+    word: "librement",
+    meaning: "自由に",
+    sentence: "Les étudiants peuvent exprimer librement leurs opinions.",
+    sentenceMeaning: "学生は自由に自分の意見を表現できます。"
+  },
+
+  {
+    word: "réutilisable",
+    meaning: "再利用可能な",
+    sentence: "J'utilise une bouteille réutilisable.",
+    sentenceMeaning: "私は再利用できるボトルを使っています。"
+  },
+
+  {
+    word: "vérifiable",
+    meaning: "検証可能な",
+    sentence: "Chaque affirmation doit reposer sur une source vérifiable.",
+    sentenceMeaning: "それぞれの主張は検証可能な情報源に基づく必要があります。"
+  },
+
+  {
+    word: "rédacteur",
+    meaning: "執筆者、編集者",
+    sentence: "Le rédacteur prépare un article sur l'environnement.",
+    sentenceMeaning: "その執筆者は環境についての記事を準備しています。"
+  },
+
+  {
+    word: "insérer",
+    meaning: "挿入する",
+    sentence: "Vous pouvez insérer une image dans le document.",
+    sentenceMeaning: "文書に画像を挿入できます。"
+  },
+
+  {
+    word: "citation",
+    meaning: "引用",
+    sentence: "Cette citation provient d'un célèbre écrivain français.",
+    sentenceMeaning: "この引用は有名なフランス人作家のものです。"
+  },
+
+  {
+    word: "équestre",
+    meaning: "馬術の",
+    sentence: "Le centre équestre propose des cours pour débutants.",
+    sentenceMeaning: "その乗馬施設では初心者向けのレッスンを行っています。"
+  },
+
+  {
+    word: "télécommunications",
+    meaning: "電気通信",
+    sentence: "Le secteur des télécommunications évolue rapidement.",
+    sentenceMeaning: "電気通信分野は急速に変化しています。"
+  },
+
+  {
+    word: "aéronautique",
+    meaning: "航空の、航空工学",
+    sentence: "La région possède une importante industrie aéronautique.",
+    sentenceMeaning: "その地域には大規模な航空産業があります。"
+  },
+
+  {
+    word: "iranien",
+    meaning: "イランの、イラン人",
+    sentence: "Elle travaille avec plusieurs chercheurs iraniens.",
+    sentenceMeaning: "彼女は複数のイラン人研究者と仕事をしています。"
+  },
+
+  {
+    word: "haïtien",
+    meaning: "ハイチの、ハイチ人",
+    sentence: "Il s'intéresse à la littérature haïtienne.",
+    sentenceMeaning: "彼はハイチ文学に興味があります。"
+  },
+
+  {
+    word: "handball",
+    meaning: "ハンドボール",
+    sentence: "Mon frère joue au handball depuis cinq ans.",
+    sentenceMeaning: "私の兄は5年間ハンドボールをしています。"
+  },
+
+  {
+    word: "athlétisme",
+    meaning: "陸上競技",
+    sentence: "Elle pratique l'athlétisme depuis le lycée.",
+    sentenceMeaning: "彼女は高校時代から陸上競技をしています。"
+  },
+
+  {
+    word: "cyclisme",
+    meaning: "自転車競技",
+    sentence: "Le cyclisme est très populaire dans cette région.",
+    sentenceMeaning: "この地域では自転車競技がとても人気です。"
+  },
+
+  {
+    word: "nautique",
+    meaning: "水上の、マリンスポーツの",
+    sentence: "La ville propose plusieurs activités nautiques.",
+    sentenceMeaning: "その都市ではさまざまなウォータースポーツを楽しめます。"
+  },
+
+  {
+    word: "polo",
+    meaning: "ポロ競技",
+    sentence: "Le polo se joue traditionnellement à cheval.",
+    sentenceMeaning: "ポロは伝統的に馬に乗って行う競技です。"
+  },
+
+  {
+    word: "OTAN",
+    meaning: "NATO、北大西洋条約機構",
+    sentence: "Plusieurs pays européens sont membres de l'OTAN.",
+    sentenceMeaning: "複数のヨーロッパ諸国がNATOに加盟しています。"
+  },
+
+  {
+    word: "Grèce",
+    meaning: "ギリシャ",
+    sentence: "Nous aimerions visiter la Grèce l'été prochain.",
+    sentenceMeaning: "私たちは来年の夏にギリシャを訪れたいです。"
+  },
+
+  {
+    word: "Liberia",
+    meaning: "リベリア",
+    sentence: "Le Liberia se trouve en Afrique de l'Ouest.",
+    sentenceMeaning: "リベリアは西アフリカにあります。"
+  },
+
+  {
+    word: "Nigeria",
+    meaning: "ナイジェリア",
+    sentence: "Le Nigeria est l'un des pays les plus peuplés d'Afrique.",
+    sentenceMeaning: "ナイジェリアはアフリカで最も人口の多い国の一つです。"
+  },
+
+  {
+    word: "émirat",
+    meaning: "首長国",
+    sentence: "Chaque émirat possède ses propres caractéristiques.",
+    sentenceMeaning: "それぞれの首長国には独自の特徴があります。"
+  },
+
+  {
+    word: "Ossétie",
+    meaning: "オセチア",
+    sentence: "L'Ossétie est une région du Caucase.",
+    sentenceMeaning: "オセチアはコーカサス地方の地域です。"
+  },
+
+  {
+    word: "Hongrie",
+    meaning: "ハンガリー",
+    sentence: "Budapest est la capitale de la Hongrie.",
+    sentenceMeaning: "ブダペストはハンガリーの首都です。"
+  },
+
+  {
+    word: "Estonie",
+    meaning: "エストニア",
+    sentence: "L'Estonie est connue pour ses services numériques.",
+    sentenceMeaning: "エストニアはデジタルサービスで知られています。"
+  },
+
+  {
+    word: "Lituanie",
+    meaning: "リトアニア",
+    sentence: "La Lituanie se situe dans la région baltique.",
+    sentenceMeaning: "リトアニアはバルト地域に位置しています。"
+  },
+
+  {
+    word: "Andorre",
+    meaning: "アンドラ",
+    sentence: "Andorre est un petit pays situé dans les Pyrénées.",
+    sentenceMeaning: "アンドラはピレネー山脈にある小さな国です。"
+  },
+
+  {
+    word: "Irlande",
+    meaning: "アイルランド",
+    sentence: "Elle a étudié en Irlande pendant un semestre.",
+    sentenceMeaning: "彼女はアイルランドで1学期間勉強しました。"
+  },
+
+  {
+    word: "Océanie",
+    meaning: "オセアニア",
+    sentence: "L'Australie est le plus grand pays d'Océanie.",
+    sentenceMeaning: "オーストラリアはオセアニア最大の国です。"
+  },
+
+  {
+    word: "capitale",
+    meaning: "首都",
+    sentence: "Paris est la capitale de la France.",
+    sentenceMeaning: "パリはフランスの首都です。"
+  },
+
+  {
+    word: "basculer",
+    meaning: "切り替わる、傾く",
+    sentence: "Vous pouvez basculer facilement entre les deux modes.",
+    sentenceMeaning: "2つのモードを簡単に切り替えることができます。"
+  },
+
+  {
+    word: "modification",
+    meaning: "変更、修正",
+    sentence: "Toute modification doit être enregistrée.",
+    sentenceMeaning: "変更内容はすべて保存する必要があります。"
+  },
+
+  {
+    word: "emprunt",
+    meaning: "借入、借用",
+    sentence: "La banque lui a accordé un emprunt.",
+    sentenceMeaning: "銀行は彼に融資を行いました。"
+  },
+
+  {
+    word: "échéance",
+    meaning: "期限、期日",
+    sentence: "L'échéance du paiement est fixée à la fin du mois.",
+    sentenceMeaning: "支払い期限は月末に設定されています。"
+  },
+
+  {
+    word: "franchir",
+    meaning: "越える",
+    sentence: "Nous avons franchi la frontière tôt le matin.",
+    sentenceMeaning: "私たちは早朝に国境を越えました。"
+  },
+
+  {
+    word: "alourdir",
+    meaning: "重くする、負担を増やす",
+    sentence: "Ces nouvelles procédures risquent d'alourdir le travail administratif.",
+    sentenceMeaning: "これらの新しい手続きは事務作業の負担を増やす可能性があります。"
+  },
+
+  {
+    word: "remontée",
+    meaning: "上昇、回復",
+    sentence: "Une remontée des prix est attendue cet hiver.",
+    sentenceMeaning: "この冬は価格の上昇が予想されています。"
+  }
+
 
   ],
 
@@ -3554,50 +6942,1458 @@ const vocabulary = {
 
   C1: [
 
-    {
-      word: "préconiser",
-      meaning: "推奨する・提唱する",
-      sentence:
-        "Les chercheurs préconisent une nouvelle approche.",
-      sentenceMeaning:
-        "研究者たちは新しいアプローチを提唱しています。"
-    },
+  
 
-    {
-      word: "s'avérer",
-      meaning: "〜であることが判明する",
-      sentence:
-        "Cette méthode s'est avérée efficace.",
-      sentenceMeaning:
-        "この方法は効果的であることが分かりました。"
-    },
+  {
+    word: "encontre",
+    meaning: "〜に反して、〜に対して",
+    sentence: "Cette décision va à l'encontre de nos principes.",
+    sentenceMeaning: "この決定は私たちの原則に反しています。"
+  },
 
-    {
-      word: "nuancer",
-      meaning: "ニュアンスを加える・限定する",
-      sentence:
-        "Il faut nuancer cette conclusion.",
-      sentenceMeaning:
-        "この結論には一定の留保を加える必要があります。"
-    },
+  {
+    word: "délibération",
+    meaning: "審議、協議",
+    sentence: "La décision sera prise après une longue délibération.",
+    sentenceMeaning: "その決定は長い審議の後に下されます。"
+  },
 
-    {
-      word: "susciter",
-      meaning: "引き起こす・喚起する",
-      sentence:
-        "Cette décision a suscité de nombreuses réactions.",
-      sentenceMeaning:
-        "この決定は多くの反応を引き起こしました。"
-    },
+  {
+    word: "rechercher",
+    meaning: "探す、研究する",
+    sentence: "Les scientifiques recherchent de nouvelles solutions.",
+    sentenceMeaning: "科学者たちは新しい解決策を探しています。"
+  },
 
-    {
-      word: "entraver",
-      meaning: "妨げる",
-      sentence:
-        "Le manque de ressources peut entraver le développement.",
-      sentenceMeaning:
-        "資源不足は発展を妨げる可能性があります。"
-    }
+  {
+    word: "effectivement",
+    meaning: "実際に、確かに",
+    sentence: "Cette méthode est effectivement plus efficace.",
+    sentenceMeaning: "この方法は実際により効果的です。"
+  },
+
+  {
+    word: "affection",
+    meaning: "愛情、疾患",
+    sentence: "Elle éprouve beaucoup d'affection pour ses grands-parents.",
+    sentenceMeaning: "彼女は祖父母に深い愛情を抱いています。"
+  },
+
+  {
+    word: "ultime",
+    meaning: "最後の、究極の",
+    sentence: "C'est notre ultime chance de terminer le projet.",
+    sentenceMeaning: "これがプロジェクトを完成させる最後のチャンスです。"
+  },
+
+  {
+    word: "clause",
+    meaning: "条項",
+    sentence: "Le contrat contient une clause particulière.",
+    sentenceMeaning: "その契約には特別な条項があります。"
+  },
+
+  {
+    word: "comporter",
+    meaning: "含む、伴う",
+    sentence: "Cette activité comporte certains risques.",
+    sentenceMeaning: "この活動には一定のリスクが伴います。"
+  },
+
+  {
+    word: "comportement",
+    meaning: "行動、振る舞い",
+    sentence: "Son comportement a beaucoup changé cette année.",
+    sentenceMeaning: "彼の行動は今年大きく変わりました。"
+  },
+
+  {
+    word: "délai",
+    meaning: "期限、期間",
+    sentence: "Vous devez respecter le délai de candidature.",
+    sentenceMeaning: "応募期限を守らなければなりません。"
+  },
+
+  {
+    word: "surcharge",
+    meaning: "過負荷、追加料金",
+    sentence: "Une surcharge de travail peut provoquer du stress.",
+    sentenceMeaning: "仕事の過剰な負担はストレスを引き起こすことがあります。"
+  },
+
+  {
+    word: "attente",
+    meaning: "待つこと、期待",
+    sentence: "Le temps d'attente est d'environ quinze minutes.",
+    sentenceMeaning: "待ち時間は約15分です。"
+  },
+
+  {
+    word: "surpopulation",
+    meaning: "人口過密、過剰収容",
+    sentence: "La surpopulation crée de nombreux problèmes urbains.",
+    sentenceMeaning: "人口過密は多くの都市問題を引き起こします。"
+  },
+
+  {
+    word: "carcéral",
+    meaning: "刑務所の",
+    sentence: "Le gouvernement souhaite améliorer les conditions carcérales.",
+    sentenceMeaning: "政府は刑務所の環境を改善したいと考えています。"
+  },
+
+  {
+    word: "raisonnement",
+    meaning: "推論、思考",
+    sentence: "Je comprends votre raisonnement.",
+    sentenceMeaning: "あなたの考え方は理解できます。"
+  },
+
+  {
+    word: "lycée",
+    meaning: "高校",
+    sentence: "Elle a commencé à apprendre le français au lycée.",
+    sentenceMeaning: "彼女は高校でフランス語を学び始めました。"
+  },
+
+  {
+    word: "menacer",
+    meaning: "脅かす",
+    sentence: "Le changement climatique menace certaines espèces.",
+    sentenceMeaning: "気候変動はいくつかの種を脅かしています。"
+  },
+
+  {
+    word: "afficher",
+    meaning: "表示する、掲示する",
+    sentence: "L'écran affiche les résultats immédiatement.",
+    sentenceMeaning: "画面には結果がすぐ表示されます。"
+  },
+
+  {
+    word: "décrochage",
+    meaning: "離脱、中退",
+    sentence: "L'école cherche à prévenir le décrochage scolaire.",
+    sentenceMeaning: "学校は中途退学を防ごうとしています。"
+  },
+
+  {
+    word: "voisin",
+    meaning: "隣人、近隣の",
+    sentence: "Mon voisin m'a aidé à porter mes bagages.",
+    sentenceMeaning: "隣人が荷物を運ぶのを手伝ってくれました。"
+  },
+
+  {
+    word: "rattrapage",
+    meaning: "追試、遅れの取り戻し",
+    sentence: "L'examen de rattrapage aura lieu en septembre.",
+    sentenceMeaning: "追試は9月に行われます。"
+  },
+
+  {
+    word: "potable",
+    meaning: "飲用可能な",
+    sentence: "Cette eau n'est pas potable.",
+    sentenceMeaning: "この水は飲めません。"
+  },
+
+  {
+    word: "gestation",
+    meaning: "妊娠期間、形成期間",
+    sentence: "Le projet est encore en gestation.",
+    sentenceMeaning: "そのプロジェクトはまだ構想段階です。"
+  },
+
+  {
+    word: "autrui",
+    meaning: "他人、他者",
+    sentence: "Il faut respecter les droits d'autrui.",
+    sentenceMeaning: "他人の権利を尊重しなければなりません。"
+  },
+
+  {
+    word: "âgé",
+    meaning: "高齢の、〜歳の",
+    sentence: "Cette association aide les personnes âgées.",
+    sentenceMeaning: "この団体は高齢者を支援しています。"
+  },
+
+  {
+    word: "amende",
+    meaning: "罰金",
+    sentence: "Il a dû payer une amende.",
+    sentenceMeaning: "彼は罰金を支払わなければなりませんでした。"
+  },
+
+  {
+    word: "forfaitaire",
+    meaning: "定額の、一律の",
+    sentence: "Une indemnité forfaitaire est versée chaque mois.",
+    sentenceMeaning: "定額の手当が毎月支給されます。"
+  },
+
+  {
+    word: "délictuel",
+    meaning: "犯罪に関する",
+    sentence: "La police surveille certains comportements délictuels.",
+    sentenceMeaning: "警察は一部の犯罪行為を監視しています。"
+  },
+
+  {
+    word: "usine",
+    meaning: "工場",
+    sentence: "Cette usine produit des pièces automobiles.",
+    sentenceMeaning: "この工場では自動車部品を生産しています。"
+  },
+
+  {
+    word: "désaccord",
+    meaning: "意見の不一致",
+    sentence: "Un désaccord subsiste entre les deux parties.",
+    sentenceMeaning: "双方の間には依然として意見の相違があります。"
+  },
+
+  {
+    word: "revenu",
+    meaning: "収入、所得",
+    sentence: "Son revenu a légèrement augmenté cette année.",
+    sentenceMeaning: "彼の収入は今年わずかに増えました。"
+  },
+
+  {
+    word: "terrestre",
+    meaning: "陸上の、地球の",
+    sentence: "Les transports terrestres représentent une grande partie du trafic.",
+    sentenceMeaning: "陸上交通は交通量の大きな部分を占めています。"
+  },
+
+  {
+    word: "serre",
+    meaning: "温室",
+    sentence: "Les tomates poussent dans une serre.",
+    sentenceMeaning: "トマトは温室で育っています。"
+  },
+
+  {
+    word: "TGV",
+    meaning: "フランス高速鉄道",
+    sentence: "Nous avons pris le TGV pour aller à Lyon.",
+    sentenceMeaning: "私たちはリヨンへ行くためにTGVに乗りました。"
+  },
+
+  {
+    word: "desserte",
+    meaning: "交通サービス、路線",
+    sentence: "La desserte ferroviaire de cette région sera améliorée.",
+    sentenceMeaning: "この地域の鉄道交通サービスが改善されます。"
+  },
+
+  {
+    word: "phréatique",
+    meaning: "地下水の",
+    sentence: "Le niveau des nappes phréatiques a baissé.",
+    sentenceMeaning: "地下水位が低下しました。"
+  },
+
+  {
+    word: "invitation",
+    meaning: "招待",
+    sentence: "J'ai reçu une invitation à la cérémonie.",
+    sentenceMeaning: "私は式典への招待を受け取りました。"
+  },
+
+  {
+    word: "taxi",
+    meaning: "タクシー",
+    sentence: "Nous avons pris un taxi jusqu'à l'aéroport.",
+    sentenceMeaning: "私たちは空港までタクシーに乗りました。"
+  },
+
+  {
+    word: "fiabilité",
+    meaning: "信頼性",
+    sentence: "Nous devons vérifier la fiabilité de ces données.",
+    sentenceMeaning: "これらのデータの信頼性を確認する必要があります。"
+  },
+
+  {
+    word: "circuler",
+    meaning: "移動する、流通する",
+    sentence: "Les bus circulent toute la nuit.",
+    sentenceMeaning: "バスは一晩中運行しています。"
+  },
+
+  {
+    word: "tri",
+    meaning: "分類、分別",
+    sentence: "Le tri des déchets est obligatoire dans cette ville.",
+    sentenceMeaning: "この都市ではごみの分別が義務付けられています。"
+  },
+
+  {
+    word: "GIEC",
+    meaning: "気候変動に関する政府間パネル",
+    sentence: "Le GIEC publie régulièrement des rapports sur le climat.",
+    sentenceMeaning: "IPCCは気候について定期的に報告書を発表しています。"
+  },
+
+  {
+    word: "température",
+    meaning: "温度、気温",
+    sentence: "La température dépassera trente degrés demain.",
+    sentenceMeaning: "明日は気温が30度を超えるでしょう。"
+  },
+
+  {
+    word: "vérifier",
+    meaning: "確認する",
+    sentence: "Je vérifie toujours mes réponses avant de terminer.",
+    sentenceMeaning: "私は終える前に必ず答えを確認します。"
+  },
+
+  {
+    word: "alternant",
+    meaning: "職業訓練と学業を両立する学生",
+    sentence: "L'entreprise accueille plusieurs alternants chaque année.",
+    sentenceMeaning: "その企業は毎年複数の職業訓練生を受け入れています。"
+  },
+
+  {
+    word: "foire",
+    meaning: "見本市、市",
+    sentence: "Une grande foire commerciale aura lieu ce week-end.",
+    sentenceMeaning: "今週末に大規模な見本市が開催されます。"
+  },
+
+  {
+    word: "conclusion",
+    meaning: "結論",
+    sentence: "La conclusion du rapport est plutôt positive.",
+    sentenceMeaning: "報告書の結論は比較的肯定的です。"
+  },
+
+  {
+    word: "discrimination",
+    meaning: "差別",
+    sentence: "La loi interdit toute forme de discrimination.",
+    sentenceMeaning: "法律はいかなる形の差別も禁止しています。"
+  },
+
+  {
+    word: "stagiaire",
+    meaning: "研修生、インターン",
+    sentence: "Le stagiaire travaille avec notre équipe depuis juin.",
+    sentenceMeaning: "そのインターンは6月から私たちのチームで働いています。"
+  },
+
+  {
+    word: "passation",
+    meaning: "引き継ぎ、締結",
+    sentence: "La passation des responsabilités se fera lundi.",
+    sentenceMeaning: "職務の引き継ぎは月曜日に行われます。"
+  },
+
+  {
+    word: "CESE",
+    meaning: "フランス経済社会環境評議会",
+    sentence: "Le CESE peut donner son avis sur certaines questions publiques.",
+    sentenceMeaning: "フランス経済社会環境評議会は特定の公共問題について意見を示すことができます。"
+  },
+
+  {
+    word: "transposer",
+    meaning: "置き換える、国内法化する",
+    sentence: "Cette règle européenne doit être transposée dans le droit national.",
+    sentenceMeaning: "このEU規則は国内法に移す必要があります。"
+  },
+
+  {
+    word: "criminalité",
+    meaning: "犯罪、犯罪率",
+    sentence: "La criminalité a diminué dans cette région.",
+    sentenceMeaning: "この地域では犯罪が減少しました。"
+  },
+
+  {
+    word: "éducateur",
+    meaning: "教育者、指導員",
+    sentence: "L'éducateur accompagne les jeunes au quotidien.",
+    sentenceMeaning: "その指導員は日常的に若者を支援しています。"
+  },
+
+  {
+    word: "siéger",
+    meaning: "議席を持つ、会議に出席する",
+    sentence: "Elle siège au conseil municipal.",
+    sentenceMeaning: "彼女は市議会の議員を務めています。"
+  },
+
+  {
+    word: "rapporteure",
+    meaning: "女性報告者",
+    sentence: "La rapporteure présentera ses conclusions demain.",
+    sentenceMeaning: "女性報告者は明日結論を発表します。"
+  },
+
+  {
+    word: "mémoriel",
+    meaning: "記憶・追悼に関する",
+    sentence: "Le musée mène un important travail mémoriel.",
+    sentenceMeaning: "その博物館は重要な記憶継承活動を行っています。"
+  },
+
+  {
+    word: "étranger",
+    meaning: "外国の、外国人",
+    sentence: "De nombreux étudiants étrangers vivent dans cette ville.",
+    sentenceMeaning: "多くの外国人学生がこの都市に住んでいます。"
+  },
+
+  {
+    word: "transmettre",
+    meaning: "伝える、送る",
+    sentence: "Je vais transmettre votre message au directeur.",
+    sentenceMeaning: "あなたのメッセージを部長に伝えます。"
+  },
+
+  {
+    word: "dégrader",
+    meaning: "悪化させる、損傷させる",
+    sentence: "La pollution peut dégrader la qualité de l'eau.",
+    sentenceMeaning: "汚染は水質を悪化させる可能性があります。"
+  },
+
+  {
+    word: "expatriation",
+    meaning: "海外移住、海外赴任",
+    sentence: "L'expatriation demande une bonne préparation.",
+    sentenceMeaning: "海外移住には十分な準備が必要です。"
+  },
+
+  {
+    word: "visa",
+    meaning: "ビザ、査証",
+    sentence: "Il faut demander un visa avant le départ.",
+    sentenceMeaning: "出発前にビザを申請する必要があります。"
+  },
+
+  {
+    word: "hebdomadaire",
+    meaning: "毎週の、週刊の",
+    sentence: "Nous avons une réunion hebdomadaire le lundi.",
+    sentenceMeaning: "私たちは毎週月曜日に会議があります。"
+  },
+
+  {
+    word: "hémicycle",
+    meaning: "議場、半円形の会議場",
+    sentence: "Les députés se réunissent dans l'hémicycle.",
+    sentenceMeaning: "議員たちは議場に集まります。"
+  },
+
+  {
+    word: "convocation",
+    meaning: "召集、呼び出し通知",
+    sentence: "J'ai reçu ma convocation pour l'examen.",
+    sentenceMeaning: "私は試験の受験通知を受け取りました。"
+  },
+
+  {
+    word: "sénateur",
+    meaning: "上院議員",
+    sentence: "Le sénateur a posé une question au gouvernement.",
+    sentenceMeaning: "その上院議員は政府に質問しました。"
+  },
+
+  {
+    word: "sénatorial",
+    meaning: "上院の",
+    sentence: "Les élections sénatoriales auront lieu prochainement.",
+    sentenceMeaning: "上院選挙が近く行われます。"
+  },
+
+  {
+    word: "prévisionnel",
+    meaning: "予測の、予定の",
+    sentence: "Nous avons préparé un budget prévisionnel.",
+    sentenceMeaning: "私たちは予算案を作成しました。"
+  },
+
+  {
+    word: "confidentialité",
+    meaning: "機密性、プライバシー",
+    sentence: "La confidentialité des données doit être garantie.",
+    sentenceMeaning: "データの機密性は保証されなければなりません。"
+  },
+
+  {
+    word: "multilatéral",
+    meaning: "多国間の",
+    sentence: "Les pays poursuivent leurs négociations multilatérales.",
+    sentenceMeaning: "各国は多国間交渉を続けています。"
+  },
+
+  {
+    word: "étroitement",
+    meaning: "密接に",
+    sentence: "Les deux équipes travaillent étroitement ensemble.",
+    sentenceMeaning: "2つのチームは密接に協力しています。"
+  },
+
+  {
+    word: "implication",
+    meaning: "関与、影響",
+    sentence: "Son implication dans le projet est essentielle.",
+    sentenceMeaning: "彼のプロジェクトへの関与は不可欠です。"
+  },
+
+  {
+    word: "maintenir",
+    meaning: "維持する",
+    sentence: "Il est important de maintenir un bon équilibre.",
+    sentenceMeaning: "良いバランスを維持することが重要です。"
+  },
+
+  {
+    word: "prolongement",
+    meaning: "延長、延長線上",
+    sentence: "Ce projet constitue le prolongement de notre première étude.",
+    sentenceMeaning: "このプロジェクトは最初の研究の延長に当たります。"
+  },
+
+  {
+    word: "interconnexion",
+    meaning: "相互接続",
+    sentence: "L'interconnexion des réseaux améliore leur efficacité.",
+    sentenceMeaning: "ネットワークの相互接続によって効率が向上します。"
+  },
+
+  {
+    word: "gardien",
+    meaning: "管理人、守衛",
+    sentence: "Le gardien ferme le bâtiment à vingt heures.",
+    sentenceMeaning: "管理人は20時に建物を閉めます。"
+  },
+
+  {
+    word: "nationalité",
+    meaning: "国籍",
+    sentence: "Elle possède la nationalité française.",
+    sentenceMeaning: "彼女はフランス国籍を持っています。"
+  },
+
+  {
+    word: "fédérer",
+    meaning: "結集させる",
+    sentence: "Ce projet cherche à fédérer les acteurs locaux.",
+    sentenceMeaning: "このプロジェクトは地域の関係者を結集させようとしています。"
+  },
+
+  {
+    word: "rayonnement",
+    meaning: "影響力、広がり",
+    sentence: "Cette université bénéficie d'un rayonnement international.",
+    sentenceMeaning: "この大学は国際的な影響力を持っています。"
+  },
+
+  {
+    word: "annuaire",
+    meaning: "名簿、ディレクトリ",
+    sentence: "Vous trouverez son numéro dans l'annuaire.",
+    sentenceMeaning: "名簿で彼の電話番号を確認できます。"
+  },
+
+  {
+    word: "remarquable",
+    meaning: "注目すべき、素晴らしい",
+    sentence: "Elle a réalisé un travail remarquable.",
+    sentenceMeaning: "彼女は素晴らしい仕事をしました。"
+  },
+
+  {
+    word: "particule",
+    meaning: "粒子",
+    sentence: "Les chercheurs étudient le comportement des particules.",
+    sentenceMeaning: "研究者たちは粒子の動きを研究しています。"
+  },
+
+  {
+    word: "pluridisciplinaire",
+    meaning: "複数分野にまたがる",
+    sentence: "Le projet repose sur une équipe pluridisciplinaire.",
+    sentenceMeaning: "このプロジェクトは複数分野の専門家チームによって進められています。"
+  },
+
+  {
+    word: "interaction",
+    meaning: "相互作用、交流",
+    sentence: "Les interactions entre étudiants favorisent l'apprentissage.",
+    sentenceMeaning: "学生同士の交流は学習を促進します。"
+  },
+
+  {
+    word: "pair",
+    meaning: "同等の人、仲間",
+    sentence: "Les chercheurs font évaluer leurs travaux par leurs pairs.",
+    sentenceMeaning: "研究者は研究を同分野の研究者に評価してもらいます。"
+  },
+
+  {
+    word: "positionner",
+    meaning: "位置づける",
+    sentence: "L'entreprise veut se positionner sur le marché européen.",
+    sentenceMeaning: "その企業はヨーロッパ市場で地位を確立したいと考えています。"
+  },
+
+  {
+    word: "directrice",
+    meaning: "女性部長、女性責任者",
+    sentence: "La directrice présentera le nouveau programme.",
+    sentenceMeaning: "女性責任者が新しいプログラムを発表します。"
+  },
+
+  {
+    word: "mécanisme",
+    meaning: "仕組み、メカニズム",
+    sentence: "Nous devons comprendre le mécanisme de cette réaction.",
+    sentenceMeaning: "この反応の仕組みを理解する必要があります。"
+  },
+
+  {
+    word: "sida",
+    meaning: "エイズ",
+    sentence: "La recherche sur le sida a beaucoup progressé.",
+    sentenceMeaning: "エイズに関する研究は大きく進歩しました。"
+  },
+
+  {
+    word: "thérapie",
+    meaning: "治療、療法",
+    sentence: "Cette thérapie donne des résultats encourageants.",
+    sentenceMeaning: "この治療法は有望な結果を示しています。"
+  },
+
+  {
+    word: "génique",
+    meaning: "遺伝子の",
+    sentence: "La thérapie génique offre de nouvelles possibilités.",
+    sentenceMeaning: "遺伝子治療は新たな可能性をもたらしています。"
+  },
+
+  {
+    word: "essai",
+    meaning: "試験、試み、エッセイ",
+    sentence: "Un nouvel essai clinique commencera bientôt.",
+    sentenceMeaning: "新しい臨床試験がまもなく始まります。"
+  },
+
+  {
+    word: "infectiologie",
+    meaning: "感染症学",
+    sentence: "Elle souhaite se spécialiser en infectiologie.",
+    sentenceMeaning: "彼女は感染症学を専門にしたいと考えています。"
+  },
+
+  {
+    word: "compétitif",
+    meaning: "競争力のある",
+    sentence: "L'entreprise veut rester compétitive sur le marché mondial.",
+    sentenceMeaning: "その企業は世界市場で競争力を維持したいと考えています。"
+  },
+
+  {
+    word: "couvrir",
+    meaning: "覆う、対象とする",
+    sentence: "Cette assurance couvre les frais médicaux.",
+    sentenceMeaning: "この保険は医療費をカバーします。"
+  },
+
+  {
+    word: "méthodologique",
+    meaning: "方法論の",
+    sentence: "Le professeur nous a donné plusieurs conseils méthodologiques.",
+    sentenceMeaning: "先生は私たちに方法論上の助言をいくつかしてくれました。"
+  },
+
+  {
+    word: "transcriptomique",
+    meaning: "トランスクリプトーム解析の",
+    sentence: "L'analyse transcriptomique permet d'étudier l'expression des gènes.",
+    sentenceMeaning: "トランスクリプトーム解析によって遺伝子発現を研究できます。"
+  },
+
+  {
+    word: "protéomique",
+    meaning: "プロテオミクスの",
+    sentence: "La protéomique joue un rôle important dans la recherche biomédicale.",
+    sentenceMeaning: "プロテオミクスは生物医学研究で重要な役割を果たします。"
+  },
+
+  {
+    word: "métabolomique",
+    meaning: "メタボロミクスの",
+    sentence: "La métabolomique permet d'analyser de nombreuses molécules.",
+    sentenceMeaning: "メタボロミクスによって多くの分子を分析できます。"
+  },
+
+  {
+    word: "préclinique",
+    meaning: "前臨床の",
+    sentence: "Les résultats précliniques sont encourageants.",
+    sentenceMeaning: "前臨床段階の結果は有望です。"
+  },
+
+  {
+    word: "cohorte",
+    meaning: "集団、コホート",
+    sentence: "L'étude suit une cohorte de mille participants.",
+    sentenceMeaning: "その研究では1000人の参加者集団を追跡しています。"
+  },
+
+  {
+    word: "quantité",
+    meaning: "量",
+    sentence: "Nous devons réduire la quantité de déchets.",
+    sentenceMeaning: "ごみの量を減らす必要があります。"
+  },
+
+  {
+    word: "hétérogène",
+    meaning: "異質な、多様な",
+    sentence: "Le groupe est composé d'étudiants très hétérogènes.",
+    sentenceMeaning: "そのグループは非常に多様な学生で構成されています。"
+  },
+
+  {
+    word: "diagnostique",
+    meaning: "診断の",
+    sentence: "Ce laboratoire développe de nouveaux outils diagnostiques.",
+    sentenceMeaning: "この研究所は新しい診断ツールを開発しています。"
+  },
+
+  {
+    word: "pronostique",
+    meaning: "予後予測の",
+    sentence: "Ce marqueur possède une valeur pronostique importante.",
+    sentenceMeaning: "この指標には重要な予後予測の価値があります。"
+  },
+
+  {
+    word: "hautement",
+    meaning: "非常に、高度に",
+    sentence: "Ce secteur exige des compétences hautement spécialisées.",
+    sentenceMeaning: "この分野では高度に専門的な能力が求められます。"
+  },
+
+  {
+    word: "recensement",
+    meaning: "国勢調査、集計",
+    sentence: "Le dernier recensement montre une hausse de la population.",
+    sentenceMeaning: "最新の国勢調査は人口増加を示しています。"
+  },
+
+  {
+    word: "exactitude",
+    meaning: "正確さ",
+    sentence: "Nous devons vérifier l'exactitude des informations.",
+    sentenceMeaning: "情報の正確性を確認する必要があります。"
+  },
+
+  {
+    word: "campus",
+    meaning: "キャンパス",
+    sentence: "Il y a plusieurs cafés sur le campus.",
+    sentenceMeaning: "キャンパスにはいくつかカフェがあります。"
+  },
+
+  {
+    word: "référentiel",
+    meaning: "基準体系、参照体系",
+    sentence: "Ce référentiel définit les compétences attendues.",
+    sentenceMeaning: "この基準体系は求められる能力を定めています。"
+  },
+
+  {
+    word: "géospatial",
+    meaning: "地理空間の",
+    sentence: "Nous utilisons des données géospatiales pour cette analyse.",
+    sentenceMeaning: "私たちはこの分析に地理空間データを使用しています。"
+  },
+
+  {
+    word: "paneuropéen",
+    meaning: "全ヨーロッパ規模の",
+    sentence: "Il s'agit d'un projet paneuropéen.",
+    sentenceMeaning: "これは全ヨーロッパ規模のプロジェクトです。"
+  },
+
+  {
+    word: "randonner",
+    meaning: "ハイキングする",
+    sentence: "Nous aimons randonner dans les Alpes.",
+    sentenceMeaning: "私たちはアルプスでハイキングするのが好きです。"
+  },
+
+  {
+    word: "officialiser",
+    meaning: "正式にする",
+    sentence: "Les deux organisations ont officialisé leur partenariat.",
+    sentenceMeaning: "2つの組織は提携を正式に発表しました。"
+  },
+
+  {
+    word: "caisse",
+    meaning: "レジ、箱、基金",
+    sentence: "Vous pouvez payer directement à la caisse.",
+    sentenceMeaning: "レジで直接支払うことができます。"
+  },
+
+  {
+    word: "continent",
+    meaning: "大陸",
+    sentence: "L'Afrique est un continent très diversifié.",
+    sentenceMeaning: "アフリカは非常に多様な大陸です。"
+  },
+
+  {
+    word: "feu",
+    meaning: "火、火災",
+    sentence: "Le feu s'est rapidement propagé dans la forêt.",
+    sentenceMeaning: "火は森の中で急速に広がりました。"
+  },
+
+  {
+    word: "végétation",
+    meaning: "植生",
+    sentence: "La végétation est très dense dans cette région.",
+    sentenceMeaning: "この地域は植生が非常に豊かです。"
+  },
+
+  {
+    word: "trentaine",
+    meaning: "約30",
+    sentence: "Une trentaine d'étudiants ont participé.",
+    sentenceMeaning: "約30人の学生が参加しました。"
+  },
+
+  {
+    word: "grade",
+    meaning: "階級、等級",
+    sentence: "Il a obtenu un grade supérieur.",
+    sentenceMeaning: "彼はより上の階級を得ました。"
+  },
+
+  {
+    word: "standard",
+    meaning: "標準、基準",
+    sentence: "Ce format est devenu un standard international.",
+    sentenceMeaning: "この形式は国際標準になりました。"
+  },
+
+  {
+    word: "unifier",
+    meaning: "統一する",
+    sentence: "Le projet vise à unifier les différents systèmes.",
+    sentenceMeaning: "このプロジェクトは異なるシステムを統一することを目的としています。"
+  },
+
+  {
+    word: "alpin",
+    meaning: "アルプスの、高山の",
+    sentence: "Le climat alpin est particulièrement froid en hiver.",
+    sentenceMeaning: "高山気候は冬に特に寒くなります。"
+  },
+
+  {
+    word: "hectare",
+    meaning: "ヘクタール",
+    sentence: "La forêt couvre plusieurs milliers d'hectares.",
+    sentenceMeaning: "その森林は数千ヘクタールに広がっています。"
+  },
+
+  {
+    word: "confronter",
+    meaning: "直面させる、比較する",
+    sentence: "Il faut confronter plusieurs points de vue.",
+    sentenceMeaning: "複数の観点を比較する必要があります。"
+  },
+
+  {
+    word: "exclusif",
+    meaning: "独占的な、限定の",
+    sentence: "Cette offre est exclusive aux nouveaux clients.",
+    sentenceMeaning: "この特典は新規顧客限定です。"
+  },
+
+  {
+    word: "pavillon",
+    meaning: "建物、展示館",
+    sentence: "Le pavillon français se trouve près de l'entrée.",
+    sentenceMeaning: "フランス館は入口の近くにあります。"
+  },
+
+  {
+    word: "participant",
+    meaning: "参加者",
+    sentence: "Chaque participant recevra un certificat.",
+    sentenceMeaning: "各参加者は証明書を受け取ります。"
+  },
+
+  {
+    word: "associatif",
+    meaning: "団体活動の、非営利団体の",
+    sentence: "Il est très actif dans le monde associatif.",
+    sentenceMeaning: "彼は市民団体の活動にとても積極的です。"
+  },
+
+  {
+    word: "vigie",
+    meaning: "監視、見張り",
+    sentence: "Ce service joue un rôle de vigie environnementale.",
+    sentenceMeaning: "この機関は環境監視の役割を果たしています。"
+  },
+
+  {
+    word: "design",
+    meaning: "デザイン",
+    sentence: "J'aime le design simple de cette application.",
+    sentenceMeaning: "私はこのアプリのシンプルなデザインが好きです。"
+  },
+
+  {
+    word: "trajet",
+    meaning: "移動、道のり",
+    sentence: "Le trajet dure environ quarante minutes.",
+    sentenceMeaning: "移動には約40分かかります。"
+  },
+
+  {
+    word: "dimension",
+    meaning: "側面、規模、寸法",
+    sentence: "Ce projet possède une forte dimension internationale.",
+    sentenceMeaning: "このプロジェクトには強い国際的な側面があります。"
+  },
+
+  {
+    word: "variation",
+    meaning: "変化、変動",
+    sentence: "On observe une variation importante des températures.",
+    sentenceMeaning: "気温に大きな変動が見られます。"
+  },
+
+  {
+    word: "repenser",
+    meaning: "考え直す、再設計する",
+    sentence: "Nous devons repenser notre manière de travailler.",
+    sentenceMeaning: "私たちは働き方を考え直す必要があります。"
+  },
+
+  {
+    word: "géodata",
+    meaning: "地理データ",
+    sentence: "Les géodatas sont utilisées pour créer cette carte.",
+    sentenceMeaning: "この地図を作成するために地理データが使われています。"
+  },
+
+  {
+    word: "cohésion",
+    meaning: "結束、一体性",
+    sentence: "Le sport peut renforcer la cohésion sociale.",
+    sentenceMeaning: "スポーツは社会的な結束を強めることができます。"
+  },
+
+  {
+    word: "projection",
+    meaning: "予測、投影",
+    sentence: "Cette projection montre l'évolution future de la population.",
+    sentenceMeaning: "この予測は将来の人口推移を示しています。"
+  },
+
+  {
+    word: "disponibilité",
+    meaning: "利用可能性、空き",
+    sentence: "Veuillez vérifier la disponibilité des chambres.",
+    sentenceMeaning: "部屋の空き状況を確認してください。"
+  },
+
+  {
+    word: "stock",
+    meaning: "在庫、備蓄",
+    sentence: "Ce produit n'est plus en stock.",
+    sentenceMeaning: "この商品はもう在庫がありません。"
+  },
+
+  {
+    word: "printanier",
+    meaning: "春の",
+    sentence: "Le temps printanier attire beaucoup de visiteurs.",
+    sentenceMeaning: "春らしい天気が多くの観光客を引きつけています。"
+  },
+
+  {
+    word: "enrichi",
+    meaning: "豊かになった、強化された",
+    sentence: "Le programme a été enrichi de nouveaux contenus.",
+    sentenceMeaning: "そのプログラムには新しい内容が追加されました。"
+  },
+
+  {
+    word: "diplômé",
+    meaning: "卒業した、卒業生",
+    sentence: "Les jeunes diplômés cherchent souvent leur premier emploi.",
+    sentenceMeaning: "新卒者はしばしば最初の仕事を探します。"
+  },
+
+  {
+    word: "antérieur",
+    meaning: "以前の、前の",
+    sentence: "Les résultats sont meilleurs que ceux des années antérieures.",
+    sentenceMeaning: "結果は以前の年より良くなっています。"
+  },
+
+  {
+    word: "artificialisation",
+    meaning: "土地の人工化、都市化",
+    sentence: "L'artificialisation des sols menace certains espaces naturels.",
+    sentenceMeaning: "土地の人工化は一部の自然地域を脅かしています。"
+  },
+
+  {
+    word: "insurrection",
+    meaning: "反乱、蜂起",
+    sentence: "L'insurrection a profondément marqué l'histoire du pays.",
+    sentenceMeaning: "その反乱は国の歴史に大きな影響を残しました。"
+  },
+
+  {
+    word: "républicain",
+    meaning: "共和制の、共和主義者",
+    sentence: "Le débat porte sur les valeurs républicaines.",
+    sentenceMeaning: "議論は共和国の価値観について行われています。"
+  },
+
+  {
+    word: "masculin",
+    meaning: "男性の、男性形",
+    sentence: "Ce nom est masculin en français.",
+    sentenceMeaning: "この名詞はフランス語では男性名詞です。"
+  },
+
+  {
+    word: "gazon",
+    meaning: "芝生",
+    sentence: "Il est interdit de marcher sur le gazon.",
+    sentenceMeaning: "芝生の上を歩くことは禁止されています。"
+  },
+
+  {
+    word: "estampe",
+    meaning: "版画",
+    sentence: "Le musée expose plusieurs estampes japonaises.",
+    sentenceMeaning: "その美術館はいくつかの日本の版画を展示しています。"
+  },
+
+  {
+    word: "réutiliser",
+    meaning: "再利用する",
+    sentence: "Nous essayons de réutiliser les emballages.",
+    sentenceMeaning: "私たちは包装材を再利用するようにしています。"
+  },
+
+  {
+    word: "publicité",
+    meaning: "広告",
+    sentence: "Cette publicité cible principalement les jeunes.",
+    sentenceMeaning: "この広告は主に若者を対象としています。"
+  },
+
+  {
+    word: "géographie",
+    meaning: "地理学",
+    sentence: "La géographie permet de mieux comprendre les territoires.",
+    sentenceMeaning: "地理学によって地域をよりよく理解できます。"
+  },
+
+  {
+    word: "jardinage",
+    meaning: "ガーデニング、園芸",
+    sentence: "Le jardinage est devenu son passe-temps préféré.",
+    sentenceMeaning: "ガーデニングは彼の一番好きな趣味になりました。"
+  },
+
+  {
+    word: "aromate",
+    meaning: "香草、香辛料",
+    sentence: "Elle cultive plusieurs aromates sur son balcon.",
+    sentenceMeaning: "彼女はベランダでいくつかの香草を育てています。"
+  },
+
+  {
+    word: "pomme",
+    meaning: "リンゴ",
+    sentence: "Je mange une pomme presque tous les jours.",
+    sentenceMeaning: "私はほぼ毎日リンゴを食べます。"
+  },
+
+  {
+    word: "dinosaure",
+    meaning: "恐竜",
+    sentence: "Les enfants adorent apprendre le nom des dinosaures.",
+    sentenceMeaning: "子どもたちは恐竜の名前を学ぶのが大好きです。"
+  },
+
+  {
+    word: "vétérinaire",
+    meaning: "獣医、獣医学の",
+    sentence: "Nous avons emmené notre chien chez le vétérinaire.",
+    sentenceMeaning: "私たちは犬を獣医に連れて行きました。"
+  },
+
+  {
+    word: "anthroponymie",
+    meaning: "人名学",
+    sentence: "L'anthroponymie étudie l'origine des noms de personnes.",
+    sentenceMeaning: "人名学は人の名前の起源を研究します。"
+  },
+
+  {
+    word: "archéologie",
+    meaning: "考古学",
+    sentence: "Elle souhaite étudier l'archéologie à l'université.",
+    sentenceMeaning: "彼女は大学で考古学を学びたいと考えています。"
+  },
+
+  {
+    word: "démographie",
+    meaning: "人口統計学",
+    sentence: "La démographie de cette région évolue rapidement.",
+    sentenceMeaning: "この地域の人口構成は急速に変化しています。"
+  },
+
+  {
+    word: "sociologie",
+    meaning: "社会学",
+    sentence: "Il étudie la sociologie depuis deux ans.",
+    sentenceMeaning: "彼は2年前から社会学を学んでいます。"
+  },
+
+  {
+    word: "matériau",
+    meaning: "材料、素材",
+    sentence: "Ce matériau est léger et résistant.",
+    sentenceMeaning: "この素材は軽くて丈夫です。"
+  },
+
+  {
+    word: "métallurgie",
+    meaning: "冶金、金属工業",
+    sentence: "La métallurgie joue un rôle important dans l'industrie.",
+    sentenceMeaning: "冶金は産業で重要な役割を果たしています。"
+  },
+
+  {
+    word: "géophysique",
+    meaning: "地球物理学",
+    sentence: "La géophysique permet d'étudier la structure de la Terre.",
+    sentenceMeaning: "地球物理学によって地球の構造を研究できます。"
+  },
+
+  {
+    word: "météorologie",
+    meaning: "気象学",
+    sentence: "Elle s'intéresse à la météorologie depuis son enfance.",
+    sentenceMeaning: "彼女は子どもの頃から気象学に興味があります。"
+  },
+
+  {
+    word: "paléontologie",
+    meaning: "古生物学",
+    sentence: "La paléontologie nous renseigne sur les espèces disparues.",
+    sentenceMeaning: "古生物学によって絶滅した生物について知ることができます。"
+  },
+
+  {
+    word: "cénozoïque",
+    meaning: "新生代の",
+    sentence: "De nombreux mammifères se sont développés durant l'ère cénozoïque.",
+    sentenceMeaning: "多くの哺乳類が新生代に発展しました。"
+  },
+
+  {
+    word: "autisme",
+    meaning: "自閉症",
+    sentence: "La recherche sur l'autisme continue de progresser.",
+    sentenceMeaning: "自閉症に関する研究は進み続けています。"
+  },
+
+  {
+    word: "secourisme",
+    meaning: "救命・応急手当",
+    sentence: "J'ai suivi une formation de secourisme.",
+    sentenceMeaning: "私は応急手当の講習を受けました。"
+  },
+
+  {
+    word: "infirmier",
+    meaning: "看護師",
+    sentence: "L'infirmier s'occupe des patients.",
+    sentenceMeaning: "看護師が患者の世話をしています。"
+  },
+
+  {
+    word: "académie",
+    meaning: "学術機関、教育行政区",
+    sentence: "Cette académie organise plusieurs concours.",
+    sentenceMeaning: "この学術機関はいくつかのコンテストを開催しています。"
+  },
+
+  {
+    word: "carnaval",
+    meaning: "カーニバル",
+    sentence: "Le carnaval attire de nombreux touristes chaque année.",
+    sentenceMeaning: "そのカーニバルには毎年多くの観光客が訪れます。"
+  },
+
+  {
+    word: "légendaire",
+    meaning: "伝説的な",
+    sentence: "Ce joueur est devenu une figure légendaire.",
+    sentenceMeaning: "この選手は伝説的な存在になりました。"
+  },
+
+  {
+    word: "monument",
+    meaning: "記念建造物、歴史的建造物",
+    sentence: "Ce monument date du Moyen Âge.",
+    sentenceMeaning: "この建造物は中世のものです。"
+  },
+
+  {
+    word: "hôtellerie",
+    meaning: "ホテル業",
+    sentence: "Elle souhaite travailler dans le secteur de l'hôtellerie.",
+    sentenceMeaning: "彼女はホテル業界で働きたいと考えています。"
+  },
+
+  {
+    word: "francophone",
+    meaning: "フランス語圏の、フランス語話者",
+    sentence: "Il existe de nombreux pays francophones en Afrique.",
+    sentenceMeaning: "アフリカには多くのフランス語圏の国があります。"
+  },
+
+  {
+    word: "algérien",
+    meaning: "アルジェリアの、アルジェリア人",
+    sentence: "J'ai rencontré un étudiant algérien à Paris.",
+    sentenceMeaning: "私はパリでアルジェリア人学生に会いました。"
+  },
+
+  {
+    word: "belge",
+    meaning: "ベルギーの、ベルギー人",
+    sentence: "Elle travaille avec une entreprise belge.",
+    sentenceMeaning: "彼女はベルギー企業と仕事をしています。"
+  },
+
+  {
+    word: "fiction",
+    meaning: "フィクション、創作",
+    sentence: "Je préfère lire des œuvres de fiction.",
+    sentenceMeaning: "私はフィクション作品を読む方が好きです。"
+  },
+
+  {
+    word: "musique",
+    meaning: "音楽",
+    sentence: "J'écoute de la musique française tous les jours.",
+    sentenceMeaning: "私は毎日フランスの音楽を聴いています。"
+  },
+
+  {
+    word: "noblesse",
+    meaning: "貴族、貴族階級",
+    sentence: "La noblesse occupait autrefois une place importante dans la société.",
+    sentenceMeaning: "かつて貴族階級は社会で重要な地位を占めていました。"
+  },
+
+  {
+    word: "capitalisme",
+    meaning: "資本主義",
+    sentence: "Le cours analyse l'histoire du capitalisme moderne.",
+    sentenceMeaning: "その授業では近代資本主義の歴史を分析します。"
+  },
+
+  {
+    word: "syndicalisme",
+    meaning: "労働組合運動",
+    sentence: "Le syndicalisme a joué un rôle important dans l'histoire sociale.",
+    sentenceMeaning: "労働組合運動は社会史で重要な役割を果たしました。"
+  },
+
+  {
+    word: "catalan",
+    meaning: "カタルーニャの、カタルーニャ語",
+    sentence: "Il parle espagnol et catalan.",
+    sentenceMeaning: "彼はスペイン語とカタルーニャ語を話します。"
+  },
+
+  {
+    word: "nordique",
+    meaning: "北欧の、北方の",
+    sentence: "Les pays nordiques sont connus pour leurs politiques sociales.",
+    sentenceMeaning: "北欧諸国は社会政策で知られています。"
+  },
+
+  {
+    word: "natation",
+    meaning: "水泳",
+    sentence: "Elle pratique la natation trois fois par semaine.",
+    sentenceMeaning: "彼女は週3回水泳をしています。"
+  },
+
+  {
+    word: "numismatique",
+    meaning: "貨幣学、コイン収集",
+    sentence: "La numismatique permet d'étudier l'histoire des monnaies.",
+    sentenceMeaning: "貨幣学では通貨の歴史を研究できます。"
+  },
+
+  {
+    word: "monarchie",
+    meaning: "君主制",
+    sentence: "Le pays est devenu une monarchie constitutionnelle.",
+    sentenceMeaning: "その国は立憲君主制になりました。"
+  },
+
+  {
+    word: "nazisme",
+    meaning: "ナチズム",
+    sentence: "Le musée présente une exposition sur l'histoire du nazisme.",
+    sentenceMeaning: "その博物館ではナチズムの歴史について展示しています。"
+  },
+
+  {
+    word: "colonial",
+    meaning: "植民地の",
+    sentence: "Le bâtiment date de la période coloniale.",
+    sentenceMeaning: "その建物は植民地時代のものです。"
+  },
+
+  {
+    word: "christianisme",
+    meaning: "キリスト教",
+    sentence: "Le christianisme s'est diffusé dans de nombreuses régions.",
+    sentenceMeaning: "キリスト教は多くの地域に広まりました。"
+  },
+
+  {
+    word: "temple",
+    meaning: "寺院、神殿",
+    sentence: "Nous avons visité un ancien temple.",
+    sentenceMeaning: "私たちは古い寺院を訪れました。"
+  },
+
+  {
+    word: "celtique",
+    meaning: "ケルトの",
+    sentence: "La région conserve plusieurs traditions celtiques.",
+    sentenceMeaning: "その地域にはいくつかのケルトの伝統が残っています。"
+  },
+
+  {
+    word: "civilisation",
+    meaning: "文明",
+    sentence: "Cette exposition présente l'histoire d'une ancienne civilisation.",
+    sentenceMeaning: "この展示では古代文明の歴史を紹介しています。"
+  },
+
+  {
+    word: "vierge",
+    meaning: "手つかずの、処女の",
+    sentence: "Cette région possède encore de vastes forêts vierges.",
+    sentenceMeaning: "この地域には今も広大な原生林があります。"
+  },
+
+  {
+    word: "oriental",
+    meaning: "東洋の、東部の",
+    sentence: "Cette ville se trouve dans la partie orientale du pays.",
+    sentenceMeaning: "この都市は国の東部にあります。"
+  },
+
+  {
+    word: "portugais",
+    meaning: "ポルトガルの、ポルトガル語",
+    sentence: "Elle apprend le portugais depuis quelques mois.",
+    sentenceMeaning: "彼女は数か月前からポルトガル語を勉強しています。"
+  },
+
+  {
+    word: "comptabiliser",
+    meaning: "数える、計上する",
+    sentence: "L'enquête comptabilise plus de mille réponses.",
+    sentenceMeaning: "その調査では1000件以上の回答が集計されています。"
+  },
+
+  {
+    word: "donateur",
+    meaning: "寄付者",
+    sentence: "Chaque donateur recevra un message de remerciement.",
+    sentenceMeaning: "各寄付者にはお礼のメッセージが送られます。"
+  },
+
+  {
+    word: "rassemblement",
+    meaning: "集会、集合",
+    sentence: "Un grand rassemblement est prévu samedi.",
+    sentenceMeaning: "土曜日に大規模な集会が予定されています。"
+  },
+
+  {
+    word: "inviter",
+    meaning: "招待する",
+    sentence: "Je voudrais inviter mes amis à dîner.",
+    sentenceMeaning: "友達を夕食に招待したいです。"
+  },
+
+  {
+    word: "palestinien",
+    meaning: "パレスチナの、パレスチナ人",
+    sentence: "Le chercheur étudie l'histoire palestinienne contemporaine.",
+    sentenceMeaning: "その研究者は現代パレスチナ史を研究しています。"
+  },
+
+  {
+    word: "diffuseur",
+    meaning: "放送事業者、配信者",
+    sentence: "Le diffuseur a obtenu les droits de retransmission.",
+    sentenceMeaning: "その放送事業者は放映権を取得しました。"
+  },
+
+  {
+    word: "vaisseau",
+    meaning: "船、宇宙船、血管",
+    sentence: "Le vaisseau spatial poursuivra sa mission pendant plusieurs mois.",
+    sentenceMeaning: "その宇宙船は数か月間任務を続けます。"
+  },
+
+  {
+    word: "réconciliation",
+    meaning: "和解",
+    sentence: "Le dialogue est indispensable à la réconciliation.",
+    sentenceMeaning: "和解には対話が不可欠です。"
+  },
+
+  {
+    word: "habiter",
+    meaning: "住む",
+    sentence: "J'habite près de l'université.",
+    sentenceMeaning: "私は大学の近くに住んでいます。"
+  }
+
+
 
   ]
 
